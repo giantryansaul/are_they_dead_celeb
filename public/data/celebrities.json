@@ -1,79 +1,79 @@
 {
-  "generatedAt": "2026-11-21T06:55:39.220Z",
+  "generatedAt": "2026-11-22T06:31:48.798Z",
   "celebrities": [
     {
-      "id": 192,
-      "name": "Morgan Freeman",
-      "popularity": 6.5,
+      "id": 1748,
+      "name": "William Shatner",
+      "popularity": 2.7,
       "isAlive": true,
-      "birthYear": 1937,
+      "birthYear": 1931,
       "deathDate": null,
       "deathAge": null,
-      "profilePath": "/jPsLqiYGSofU4s6BjrxnefMfabb.jpg",
+      "profilePath": "/8X9RuRmwOYQewfCvGg8zFZejC6U.jpg",
       "knownFor": [
-        "The Dark Knight",
-        "The Shawshank Redemption",
-        "The Dark Knight Rises"
+        "The Big Bang Theory",
+        "Over the Hedge",
+        "Miss Congeniality"
       ]
     },
     {
-      "id": 380,
-      "name": "Robert De Niro",
-      "popularity": 6.1,
+      "id": 6065,
+      "name": "Dennis Quaid",
+      "popularity": 5.4,
       "isAlive": true,
-      "birthYear": 1943,
+      "birthYear": 1954,
       "deathDate": null,
       "deathAge": null,
-      "profilePath": "/cT8htcckIuyI1Lqwt1CvD02ynTh.jpg",
+      "profilePath": "/lMaDAJHzsKH7U3dln2B3kY3rOhE.jpg",
       "knownFor": [
-        "Joker",
-        "Bohemian Rhapsody",
-        "GoodFellas"
+        "The Day After Tomorrow",
+        "The Substance",
+        "G.I. Joe: The Rise of Cobra"
       ]
     },
     {
-      "id": 10223,
-      "name": "Jane Seymour",
-      "popularity": 2,
-      "isAlive": true,
-      "birthYear": 1951,
-      "deathDate": null,
-      "deathAge": null,
-      "profilePath": "/4crZXhSXSeAiwZDZyjfQ9dMgbj0.jpg",
-      "knownFor": [
-        "How I Met Your Mother",
-        "Wedding Crashers",
-        "Smallville"
-      ]
-    },
-    {
-      "id": 6588,
-      "name": "Isabella Rossellini",
-      "popularity": 1.7,
-      "isAlive": true,
-      "birthYear": 1952,
-      "deathDate": null,
-      "deathAge": null,
-      "profilePath": "/z0zojT6nwDxi35HMcXlVpBfuBAU.jpg",
-      "knownFor": [
-        "Incredibles 2",
-        "The Simpsons",
-        "Friends"
-      ]
-    },
-    {
-      "id": 3026,
-      "name": "Rob Reiner",
-      "popularity": 2.1,
+      "id": 7487,
+      "name": "David Bowie",
+      "popularity": 1.9,
       "isAlive": false,
       "birthYear": 1947,
-      "deathDate": "2025-12-14",
-      "deathAge": 78,
-      "profilePath": "/2nxxxj3aIU35eCOUEFBD0ireEhZ.jpg",
+      "deathDate": "2016-01-10",
+      "deathAge": 69,
+      "profilePath": "/8NHhlyuj9CJq7Q5gSCo9rQ6pbf3.jpg",
       "knownFor": [
-        "The Wolf of Wall Street",
-        "Good Will Hunting",
-        "The Simpsons"
+        "The Prestige",
+        "Zoolander",
+        "SpongeBob SquarePants"
+      ]
+    },
+    {
+      "id": 1902,
+      "name": "Dianne Wiest",
+      "popularity": 2.6,
+      "isAlive": true,
+      "birthYear": 1948,
+      "deathDate": null,
+      "deathAge": null,
+      "profilePath": "/p9mfzY68FtEbedOMNB5X4eBShhx.jpg",
+      "knownFor": [
+        "Edward Scissorhands",
+        "The Mule",
+        "Robots"
+      ]
+    },
+    {
+      "id": 3094,
+      "name": "Talia Shire",
+      "popularity": 2.6,
+      "isAlive": true,
+      "birthYear": 1946,
+      "deathDate": null,
+      "deathAge": null,
+      "profilePath": "/oktJmlLeyYKBCWPNjHskDwAfjct.jpg",
+      "knownFor": [
+        "The Godfather",
+        "The Godfather Part II",
+        "Rocky"
       ]
     }
   ]
