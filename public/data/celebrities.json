@@ -1,79 +1,79 @@
 {
-  "generatedAt": "2026-11-22T06:31:48.798Z",
+  "generatedAt": "2026-11-23T07:21:44.314Z",
   "celebrities": [
     {
-      "id": 1748,
-      "name": "William Shatner",
-      "popularity": 2.7,
-      "isAlive": true,
-      "birthYear": 1931,
-      "deathDate": null,
-      "deathAge": null,
-      "profilePath": "/8X9RuRmwOYQewfCvGg8zFZejC6U.jpg",
-      "knownFor": [
-        "The Big Bang Theory",
-        "Over the Hedge",
-        "Miss Congeniality"
-      ]
-    },
-    {
-      "id": 6065,
-      "name": "Dennis Quaid",
-      "popularity": 5.4,
-      "isAlive": true,
-      "birthYear": 1954,
-      "deathDate": null,
-      "deathAge": null,
-      "profilePath": "/lMaDAJHzsKH7U3dln2B3kY3rOhE.jpg",
-      "knownFor": [
-        "The Day After Tomorrow",
-        "The Substance",
-        "G.I. Joe: The Rise of Cobra"
-      ]
-    },
-    {
-      "id": 7487,
-      "name": "David Bowie",
-      "popularity": 1.9,
+      "id": 58115,
+      "name": "Eric Dane",
+      "popularity": 4,
       "isAlive": false,
-      "birthYear": 1947,
-      "deathDate": "2016-01-10",
-      "deathAge": 69,
-      "profilePath": "/8NHhlyuj9CJq7Q5gSCo9rQ6pbf3.jpg",
+      "birthYear": 1972,
+      "deathDate": "2026-02-19",
+      "deathAge": 53,
+      "profilePath": "/4PsLKBKN4e0zRT2oS4BjE8Xu1un.jpg",
       "knownFor": [
-        "The Prestige",
-        "Zoolander",
-        "SpongeBob SquarePants"
+        "Euphoria",
+        "Grey's Anatomy",
+        "X-Men: The Last Stand"
       ]
     },
     {
-      "id": 1902,
-      "name": "Dianne Wiest",
-      "popularity": 2.6,
-      "isAlive": true,
-      "birthYear": 1948,
-      "deathDate": null,
-      "deathAge": null,
-      "profilePath": "/p9mfzY68FtEbedOMNB5X4eBShhx.jpg",
+      "id": 14911,
+      "name": "Penny Marshall",
+      "popularity": 0.9,
+      "isAlive": false,
+      "birthYear": 1943,
+      "deathDate": "2018-12-17",
+      "deathAge": 75,
+      "profilePath": "/vzRgjy7Lsc6edyJ21Ab4QbF2CUT.jpg",
       "knownFor": [
-        "Edward Scissorhands",
-        "The Mule",
-        "Robots"
+        "The Simpsons",
+        "Big",
+        "Bones"
       ]
     },
     {
-      "id": 3094,
-      "name": "Talia Shire",
-      "popularity": 2.6,
+      "id": 38225,
+      "name": "Cher",
+      "popularity": 1.6,
       "isAlive": true,
       "birthYear": 1946,
       "deathDate": null,
       "deathAge": null,
-      "profilePath": "/oktJmlLeyYKBCWPNjHskDwAfjct.jpg",
+      "profilePath": "/yDglV70XMu2cBWZigp5Jxd4etfv.jpg",
       "knownFor": [
-        "The Godfather",
-        "The Godfather Part II",
-        "Rocky"
+        "Mamma Mia! Here We Go Again",
+        "Burlesque",
+        "Zookeeper"
+      ]
+    },
+    {
+      "id": 77260,
+      "name": "Paul Anka",
+      "popularity": 1.6,
+      "isAlive": true,
+      "birthYear": 1941,
+      "deathDate": null,
+      "deathAge": null,
+      "profilePath": "/8Qx0tMaYEPAWkUOwOnsnm4lZad5.jpg",
+      "knownFor": [
+        "The Simpsons",
+        "That '70s Show",
+        "Gilmore Girls"
+      ]
+    },
+    {
+      "id": 1205,
+      "name": "Richard Gere",
+      "popularity": 4,
+      "isAlive": true,
+      "birthYear": 1949,
+      "deathDate": null,
+      "deathAge": null,
+      "profilePath": "/i7wcBNmFldh2E4QInCvmv7CPSIR.jpg",
+      "knownFor": [
+        "The Simpsons",
+        "Pretty Woman",
+        "Hachi: A Dog's Tale"
       ]
     }
   ]
