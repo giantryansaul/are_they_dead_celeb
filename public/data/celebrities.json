@@ -1,79 +1,79 @@
 {
-  "generatedAt": "2026-11-23T07:21:44.314Z",
+  "generatedAt": "2026-11-24T09:42:42.371Z",
   "celebrities": [
     {
-      "id": 58115,
-      "name": "Eric Dane",
-      "popularity": 4,
-      "isAlive": false,
-      "birthYear": 1972,
-      "deathDate": "2026-02-19",
-      "deathAge": 53,
-      "profilePath": "/4PsLKBKN4e0zRT2oS4BjE8Xu1un.jpg",
-      "knownFor": [
-        "Euphoria",
-        "Grey's Anatomy",
-        "X-Men: The Last Stand"
-      ]
-    },
-    {
-      "id": 14911,
-      "name": "Penny Marshall",
-      "popularity": 0.9,
-      "isAlive": false,
-      "birthYear": 1943,
-      "deathDate": "2018-12-17",
-      "deathAge": 75,
-      "profilePath": "/vzRgjy7Lsc6edyJ21Ab4QbF2CUT.jpg",
-      "knownFor": [
-        "The Simpsons",
-        "Big",
-        "Bones"
-      ]
-    },
-    {
-      "id": 38225,
-      "name": "Cher",
-      "popularity": 1.6,
+      "id": 6159,
+      "name": "Ron Howard",
+      "popularity": 2.8,
       "isAlive": true,
-      "birthYear": 1946,
+      "birthYear": 1954,
       "deathDate": null,
       "deathAge": null,
-      "profilePath": "/yDglV70XMu2cBWZigp5Jxd4etfv.jpg",
+      "profilePath": "/tDKn6gAgvARdQRfuem2JwyNcP3B.jpg",
       "knownFor": [
-        "Mamma Mia! Here We Go Again",
-        "Burlesque",
-        "Zookeeper"
-      ]
-    },
-    {
-      "id": 77260,
-      "name": "Paul Anka",
-      "popularity": 1.6,
-      "isAlive": true,
-      "birthYear": 1941,
-      "deathDate": null,
-      "deathAge": null,
-      "profilePath": "/8Qx0tMaYEPAWkUOwOnsnm4lZad5.jpg",
-      "knownFor": [
+        "A Beautiful Mind",
         "The Simpsons",
-        "That '70s Show",
-        "Gilmore Girls"
+        "The Da Vinci Code"
       ]
     },
     {
-      "id": 1205,
-      "name": "Richard Gere",
-      "popularity": 4,
-      "isAlive": true,
+      "id": 1218598,
+      "name": "Lisa Marie Presley",
+      "popularity": 0.7,
+      "isAlive": false,
+      "birthYear": 1968,
+      "deathDate": "2023-01-12",
+      "deathAge": 54,
+      "profilePath": "/vW2W1WwSUwB0uFRSgCA0DfYyRJ7.jpg",
+      "knownFor": [
+        "Leaving Neverland",
+        "Jimmy Kimmel Live!",
+        "American Idol"
+      ]
+    },
+    {
+      "id": 16475,
+      "name": "Burt Reynolds",
+      "popularity": 2.3,
+      "isAlive": false,
+      "birthYear": 1936,
+      "deathDate": "2018-09-06",
+      "deathAge": 82,
+      "profilePath": "/5FNuc4f1OR9EF9QcrcnFIr3zZQr.jpg",
+      "knownFor": [
+        "The Longest Yard",
+        "The X-Files",
+        "Boogie Nights"
+      ]
+    },
+    {
+      "id": 133858,
+      "name": "Kenny Rogers",
+      "popularity": 1,
+      "isAlive": false,
+      "birthYear": 1938,
+      "deathDate": "2020-03-20",
+      "deathAge": 81,
+      "profilePath": "/mv7wG2gEhsiEogfnA89127I6FMW.jpg",
+      "knownFor": [
+        "How I Met Your Mother",
+        "Dr. Quinn, Medicine Woman",
+        "The Muppet Show"
+      ]
+    },
+    {
+      "id": 10409,
+      "name": "Shelley Duvall",
+      "popularity": 1.7,
+      "isAlive": false,
       "birthYear": 1949,
-      "deathDate": null,
-      "deathAge": null,
-      "profilePath": "/i7wcBNmFldh2E4QInCvmv7CPSIR.jpg",
+      "deathDate": "2024-07-11",
+      "deathAge": 75,
+      "profilePath": "/zwscEWl7QLiOsfsvzGXFjAQCVp3.jpg",
       "knownFor": [
-        "The Simpsons",
-        "Pretty Woman",
-        "Hachi: A Dog's Tale"
+        "The Shining",
+        "Annie Hall",
+        "Frankenweenie"
       ]
     }
   ]
