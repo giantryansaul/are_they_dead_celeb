@@ -1,79 +1,79 @@
 {
-  "generatedAt": "2026-11-24T09:42:42.371Z",
+  "generatedAt": "2026-11-25T08:16:36.049Z",
   "celebrities": [
     {
-      "id": 6159,
-      "name": "Ron Howard",
-      "popularity": 2.8,
+      "id": 18999,
+      "name": "J.K. Simmons",
+      "popularity": 6.7,
       "isAlive": true,
-      "birthYear": 1954,
+      "birthYear": 1955,
       "deathDate": null,
       "deathAge": null,
-      "profilePath": "/tDKn6gAgvARdQRfuem2JwyNcP3B.jpg",
+      "profilePath": "/ScmKoJ9eiSUOthAt1PDNLi8Fkw.jpg",
       "knownFor": [
-        "A Beautiful Mind",
+        "Spider-Man: No Way Home",
+        "Spider-Man",
+        "Zootopia"
+      ]
+    },
+    {
+      "id": 176027,
+      "name": "Gloria Steinem",
+      "popularity": 0.9,
+      "isAlive": false,
+      "birthYear": 1934,
+      "deathDate": "2026-09-02",
+      "deathAge": 92,
+      "profilePath": "/7MjgrZjTlG9V4kwdzV2igvoImAr.jpg",
+      "knownFor": [
+        "The L Word",
+        "The First Wives Club",
+        "My Best Friend's Girl"
+      ]
+    },
+    {
+      "id": 515,
+      "name": "Glenn Close",
+      "popularity": 8.6,
+      "isAlive": true,
+      "birthYear": 1947,
+      "deathDate": null,
+      "deathAge": null,
+      "profilePath": "/4VHZ1GfLwN7MUgApy0LCBzdDF9L.jpg",
+      "knownFor": [
+        "Guardians of the Galaxy",
         "The Simpsons",
-        "The Da Vinci Code"
+        "Cruella"
       ]
     },
     {
-      "id": 1218598,
-      "name": "Lisa Marie Presley",
-      "popularity": 0.7,
-      "isAlive": false,
-      "birthYear": 1968,
-      "deathDate": "2023-01-12",
-      "deathAge": 54,
-      "profilePath": "/vW2W1WwSUwB0uFRSgCA0DfYyRJ7.jpg",
+      "id": 10730,
+      "name": "Rowan Atkinson",
+      "popularity": 4.6,
+      "isAlive": true,
+      "birthYear": 1955,
+      "deathDate": null,
+      "deathAge": null,
+      "profilePath": "/gdiN2zLjC3Mnfrp7hM3TXVJjWJv.jpg",
       "knownFor": [
-        "Leaving Neverland",
-        "Jimmy Kimmel Live!",
-        "American Idol"
+        "The Lion King",
+        "Love Actually",
+        "Scooby-Doo"
       ]
     },
     {
-      "id": 16475,
-      "name": "Burt Reynolds",
-      "popularity": 2.3,
-      "isAlive": false,
-      "birthYear": 1936,
-      "deathDate": "2018-09-06",
-      "deathAge": 82,
-      "profilePath": "/5FNuc4f1OR9EF9QcrcnFIr3zZQr.jpg",
+      "id": 4038,
+      "name": "Susan Sarandon",
+      "popularity": 3.1,
+      "isAlive": true,
+      "birthYear": 1946,
+      "deathDate": null,
+      "deathAge": null,
+      "profilePath": "/jR6l2EfvvGA8qCzZ7MB5FT9ZLkq.jpg",
       "knownFor": [
-        "The Longest Yard",
-        "The X-Files",
-        "Boogie Nights"
-      ]
-    },
-    {
-      "id": 133858,
-      "name": "Kenny Rogers",
-      "popularity": 1,
-      "isAlive": false,
-      "birthYear": 1938,
-      "deathDate": "2020-03-20",
-      "deathAge": 81,
-      "profilePath": "/mv7wG2gEhsiEogfnA89127I6FMW.jpg",
-      "knownFor": [
-        "How I Met Your Mother",
-        "Dr. Quinn, Medicine Woman",
-        "The Muppet Show"
-      ]
-    },
-    {
-      "id": 10409,
-      "name": "Shelley Duvall",
-      "popularity": 1.7,
-      "isAlive": false,
-      "birthYear": 1949,
-      "deathDate": "2024-07-11",
-      "deathAge": 75,
-      "profilePath": "/zwscEWl7QLiOsfsvzGXFjAQCVp3.jpg",
-      "knownFor": [
-        "The Shining",
-        "Annie Hall",
-        "Frankenweenie"
+        "Rick and Morty",
+        "The Simpsons",
+        "Friends"
       ]
     }
   ]
