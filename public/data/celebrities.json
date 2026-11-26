@@ -1,79 +1,79 @@
 {
-  "generatedAt": "2026-11-25T08:16:36.049Z",
+  "generatedAt": "2026-11-26T08:02:15.807Z",
   "celebrities": [
     {
-      "id": 18999,
-      "name": "J.K. Simmons",
-      "popularity": 6.7,
-      "isAlive": true,
-      "birthYear": 1955,
-      "deathDate": null,
-      "deathAge": null,
-      "profilePath": "/ScmKoJ9eiSUOthAt1PDNLi8Fkw.jpg",
-      "knownFor": [
-        "Spider-Man: No Way Home",
-        "Spider-Man",
-        "Zootopia"
-      ]
-    },
-    {
-      "id": 176027,
-      "name": "Gloria Steinem",
-      "popularity": 0.9,
+      "id": 81390,
+      "name": "Aaron Carter",
+      "popularity": 0.8,
       "isAlive": false,
-      "birthYear": 1934,
-      "deathDate": "2026-09-02",
-      "deathAge": 92,
-      "profilePath": "/7MjgrZjTlG9V4kwdzV2igvoImAr.jpg",
+      "birthYear": 1987,
+      "deathDate": "2022-11-05",
+      "deathAge": 34,
+      "profilePath": "/sOjJvdhWRWo5lFo0Sewhw2vTN38.jpg",
       "knownFor": [
-        "The L Word",
-        "The First Wives Club",
-        "My Best Friend's Girl"
+        "Sabrina, the Teenage Witch",
+        "Lizzie McGuire",
+        "Fat Albert"
       ]
     },
     {
-      "id": 515,
-      "name": "Glenn Close",
-      "popularity": 8.6,
+      "id": 20402,
+      "name": "Julian McMahon",
+      "popularity": 2.1,
+      "isAlive": false,
+      "birthYear": 1968,
+      "deathDate": "2025-07-02",
+      "deathAge": 56,
+      "profilePath": "/PirhJFimrT5iK0qru4SzlwLW4G.jpg",
+      "knownFor": [
+        "Fantastic Four",
+        "Fantastic Four: Rise of the Silver Surfer",
+        "RED"
+      ]
+    },
+    {
+      "id": 1223677,
+      "name": "Anthony Bourdain",
+      "popularity": 0.6,
+      "isAlive": false,
+      "birthYear": 1956,
+      "deathDate": "2018-06-08",
+      "deathAge": 61,
+      "profilePath": "/436fCoWkAuNxMeVJU1UBktwpK6O.jpg",
+      "knownFor": [
+        "Ratatouille",
+        "The Simpsons",
+        "The Big Short"
+      ]
+    },
+    {
+      "id": 4512,
+      "name": "James Woods",
+      "popularity": 2.4,
       "isAlive": true,
       "birthYear": 1947,
       "deathDate": null,
       "deathAge": null,
-      "profilePath": "/4VHZ1GfLwN7MUgApy0LCBzdDF9L.jpg",
+      "profilePath": "/tLH7mpH4KqkWL5VgjueTbewGsfK.jpg",
       "knownFor": [
-        "Guardians of the Galaxy",
+        "Oppenheimer",
         "The Simpsons",
-        "Cruella"
+        "Hercules"
       ]
     },
     {
-      "id": 10730,
-      "name": "Rowan Atkinson",
-      "popularity": 4.6,
-      "isAlive": true,
-      "birthYear": 1955,
-      "deathDate": null,
-      "deathAge": null,
-      "profilePath": "/gdiN2zLjC3Mnfrp7hM3TXVJjWJv.jpg",
+      "id": 81487,
+      "name": "George Michael",
+      "popularity": 1,
+      "isAlive": false,
+      "birthYear": 1963,
+      "deathDate": "2016-12-25",
+      "deathAge": 53,
+      "profilePath": "/97ZAoQtREhnQJ7VM5013SAAhOXu.jpg",
       "knownFor": [
-        "The Lion King",
-        "Love Actually",
-        "Scooby-Doo"
-      ]
-    },
-    {
-      "id": 4038,
-      "name": "Susan Sarandon",
-      "popularity": 3.1,
-      "isAlive": true,
-      "birthYear": 1946,
-      "deathDate": null,
-      "deathAge": null,
-      "profilePath": "/jR6l2EfvvGA8qCzZ7MB5FT9ZLkq.jpg",
-      "knownFor": [
-        "Rick and Morty",
-        "The Simpsons",
-        "Friends"
+        "Last Christmas",
+        "American Idol",
+        "The View"
       ]
     }
   ]
