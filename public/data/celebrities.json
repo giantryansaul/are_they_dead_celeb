@@ -1,79 +1,79 @@
 {
-  "generatedAt": "2026-11-26T08:02:15.807Z",
+  "generatedAt": "2026-11-27T08:07:42.157Z",
   "celebrities": [
     {
-      "id": 81390,
-      "name": "Aaron Carter",
-      "popularity": 0.8,
-      "isAlive": false,
-      "birthYear": 1987,
-      "deathDate": "2022-11-05",
-      "deathAge": 34,
-      "profilePath": "/sOjJvdhWRWo5lFo0Sewhw2vTN38.jpg",
-      "knownFor": [
-        "Sabrina, the Teenage Witch",
-        "Lizzie McGuire",
-        "Fat Albert"
-      ]
-    },
-    {
-      "id": 20402,
-      "name": "Julian McMahon",
-      "popularity": 2.1,
-      "isAlive": false,
-      "birthYear": 1968,
-      "deathDate": "2025-07-02",
-      "deathAge": 56,
-      "profilePath": "/PirhJFimrT5iK0qru4SzlwLW4G.jpg",
-      "knownFor": [
-        "Fantastic Four",
-        "Fantastic Four: Rise of the Silver Surfer",
-        "RED"
-      ]
-    },
-    {
-      "id": 1223677,
-      "name": "Anthony Bourdain",
-      "popularity": 0.6,
-      "isAlive": false,
-      "birthYear": 1956,
-      "deathDate": "2018-06-08",
-      "deathAge": 61,
-      "profilePath": "/436fCoWkAuNxMeVJU1UBktwpK6O.jpg",
-      "knownFor": [
-        "Ratatouille",
-        "The Simpsons",
-        "The Big Short"
-      ]
-    },
-    {
-      "id": 4512,
-      "name": "James Woods",
-      "popularity": 2.4,
+      "id": 37935,
+      "name": "Steven Tyler",
+      "popularity": 1,
       "isAlive": true,
-      "birthYear": 1947,
+      "birthYear": 1948,
       "deathDate": null,
       "deathAge": null,
-      "profilePath": "/tLH7mpH4KqkWL5VgjueTbewGsfK.jpg",
+      "profilePath": "/t1ElEeigYwZfktgGr1VUcKBXkgB.jpg",
       "knownFor": [
-        "Oppenheimer",
         "The Simpsons",
-        "Hercules"
+        "The Polar Express",
+        "Two and a Half Men"
       ]
     },
     {
-      "id": 81487,
-      "name": "George Michael",
-      "popularity": 1,
+      "id": 5129,
+      "name": "Paul Reubens",
+      "popularity": 1.5,
       "isAlive": false,
-      "birthYear": 1963,
-      "deathDate": "2016-12-25",
-      "deathAge": 53,
-      "profilePath": "/97ZAoQtREhnQJ7VM5013SAAhOXu.jpg",
+      "birthYear": 1952,
+      "deathDate": "2023-07-30",
+      "deathAge": 70,
+      "profilePath": "/ybp9v90mrHtYVQkgHcf5lSAkt76.jpg",
       "knownFor": [
-        "Last Christmas",
-        "American Idol",
-        "The View"
+        "The Nightmare Before Christmas",
+        "Batman Returns",
+        "Matilda"
+      ]
+    },
+    {
+      "id": 1104,
+      "name": "Jesse Ventura",
+      "popularity": 1.2,
+      "isAlive": true,
+      "birthYear": 1951,
+      "deathDate": null,
+      "deathAge": null,
+      "profilePath": "/j1OaAOYJbelxGrFMzlwz6wfGaXA.jpg",
+      "knownFor": [
+        "Predator",
+        "Batman & Robin",
+        "The Naked Gun: From the Files of Police Squad!"
+      ]
+    },
+    {
+      "id": 1,
+      "name": "George Lucas",
+      "popularity": 2.9,
+      "isAlive": true,
+      "birthYear": 1944,
+      "deathDate": null,
+      "deathAge": null,
+      "profilePath": "/mDLDvsx8PaZoEThkBdyaG1JxPdf.jpg",
+      "knownFor": [
+        "The Godfather",
+        "Star Wars",
+        "Star Wars: The Force Awakens"
+      ]
+    },
+    {
+      "id": 23185,
+      "name": "Brian Wilson",
+      "popularity": 0.6,
+      "isAlive": false,
+      "birthYear": 1942,
+      "deathDate": "2025-06-11",
+      "deathAge": 82,
+      "profilePath": "/9H8jg2qqSFYcpOqXRVZ7jf6rKUX.jpg",
+      "knownFor": [
+        "Full House",
+        "Love & Mercy",
+        "Saturday Night Live"
       ]
     }
   ]
