@@ -1,79 +1,79 @@
 {
-  "generatedAt": "2026-11-27T08:07:42.157Z",
+  "generatedAt": "2026-11-28T07:33:27.984Z",
   "celebrities": [
     {
-      "id": 37935,
-      "name": "Steven Tyler",
-      "popularity": 1,
+      "id": 6861,
+      "name": "Andre Braugher",
+      "popularity": 1.7,
+      "isAlive": false,
+      "birthYear": 1962,
+      "deathDate": "2023-12-11",
+      "deathAge": 61,
+      "profilePath": "/zdemT9c1U4Muxf7hi0iFq2zHNLd.jpg",
+      "knownFor": [
+        "Fantastic Four: Rise of the Silver Surfer",
+        "House",
+        "The Mist"
+      ]
+    },
+    {
+      "id": 23220,
+      "name": "Cliff Richard",
+      "popularity": 0.6,
       "isAlive": true,
-      "birthYear": 1948,
+      "birthYear": 1940,
       "deathDate": null,
       "deathAge": null,
-      "profilePath": "/t1ElEeigYwZfktgGr1VUcKBXkgB.jpg",
+      "profilePath": "/6GFjqrMxg1DNV6AU7HHn00p6wdj.jpg",
       "knownFor": [
-        "The Simpsons",
-        "The Polar Express",
-        "Two and a Half Men"
+        "Top Gear",
+        "The Graham Norton Show",
+        "Thunderbirds Are GO"
       ]
     },
     {
-      "id": 5129,
-      "name": "Paul Reubens",
-      "popularity": 1.5,
-      "isAlive": false,
-      "birthYear": 1952,
-      "deathDate": "2023-07-30",
-      "deathAge": 70,
-      "profilePath": "/ybp9v90mrHtYVQkgHcf5lSAkt76.jpg",
+      "id": 658,
+      "name": "Alfred Molina",
+      "popularity": 3.2,
+      "isAlive": true,
+      "birthYear": 1953,
+      "deathDate": null,
+      "deathAge": null,
+      "profilePath": "/nJo91Czesn6z0d0pkfbDoVZY3sg.jpg",
       "knownFor": [
-        "The Nightmare Before Christmas",
-        "Batman Returns",
-        "Matilda"
+        "Spider-Man: No Way Home",
+        "Spider-Man 2",
+        "Raiders of the Lost Ark"
       ]
     },
     {
-      "id": 1104,
-      "name": "Jesse Ventura",
-      "popularity": 1.2,
+      "id": 2710,
+      "name": "James Cameron",
+      "popularity": 3.9,
+      "isAlive": true,
+      "birthYear": 1954,
+      "deathDate": null,
+      "deathAge": null,
+      "profilePath": "/9NAZnTjBQ9WcXAQEzZpKy4vdQto.jpg",
+      "knownFor": [
+        "Avatar",
+        "Titanic",
+        "Gravity"
+      ]
+    },
+    {
+      "id": 19728,
+      "name": "Mark Harmon",
+      "popularity": 2.6,
       "isAlive": true,
       "birthYear": 1951,
       "deathDate": null,
       "deathAge": null,
-      "profilePath": "/j1OaAOYJbelxGrFMzlwz6wfGaXA.jpg",
+      "profilePath": "/jDRXlmBItH9IyXk9UhafpOSBIq7.jpg",
       "knownFor": [
-        "Predator",
-        "Batman & Robin",
-        "The Naked Gun: From the Files of Police Squad!"
-      ]
-    },
-    {
-      "id": 1,
-      "name": "George Lucas",
-      "popularity": 2.9,
-      "isAlive": true,
-      "birthYear": 1944,
-      "deathDate": null,
-      "deathAge": null,
-      "profilePath": "/mDLDvsx8PaZoEThkBdyaG1JxPdf.jpg",
-      "knownFor": [
-        "The Godfather",
-        "Star Wars",
-        "Star Wars: The Force Awakens"
-      ]
-    },
-    {
-      "id": 23185,
-      "name": "Brian Wilson",
-      "popularity": 0.6,
-      "isAlive": false,
-      "birthYear": 1942,
-      "deathDate": "2025-06-11",
-      "deathAge": 82,
-      "profilePath": "/9H8jg2qqSFYcpOqXRVZ7jf6rKUX.jpg",
-      "knownFor": [
-        "Full House",
-        "Love & Mercy",
-        "Saturday Night Live"
+        "Fear and Loathing in Las Vegas",
+        "Family Guy",
+        "Freaky Friday"
       ]
     }
   ]
