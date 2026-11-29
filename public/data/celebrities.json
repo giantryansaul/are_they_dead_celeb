@@ -1,79 +1,79 @@
 {
-  "generatedAt": "2026-11-28T07:33:27.984Z",
+  "generatedAt": "2026-11-29T07:08:05.607Z",
   "celebrities": [
     {
-      "id": 6861,
-      "name": "Andre Braugher",
+      "id": 31070,
+      "name": "Ryan O'Neal",
+      "popularity": 1.4,
+      "isAlive": false,
+      "birthYear": 1941,
+      "deathDate": "2023-12-08",
+      "deathAge": 82,
+      "profilePath": "/fVOj551i42ZlmBr3BvRKvfj7Mdj.jpg",
+      "knownFor": [
+        "Bones",
+        "Barry Lyndon",
+        "Desperate Housewives"
+      ]
+    },
+    {
+      "id": 14408,
+      "name": "Matthew Perry",
+      "popularity": 2.8,
+      "isAlive": false,
+      "birthYear": 1969,
+      "deathDate": "2023-10-28",
+      "deathAge": 54,
+      "profilePath": "/ecDzkLWPV1z0x31I1GTjNmLxAHk.jpg",
+      "knownFor": [
+        "The Simpsons",
+        "Friends",
+        "17 Again"
+      ]
+    },
+    {
+      "id": 8930,
+      "name": "John Cleese",
+      "popularity": 2.4,
+      "isAlive": true,
+      "birthYear": 1939,
+      "deathDate": null,
+      "deathAge": null,
+      "profilePath": "/nQpBf77cStmR35V0XOinm2zZMWG.jpg",
+      "knownFor": [
+        "Harry Potter and the Philosopher's Stone",
+        "Harry Potter and the Chamber of Secrets",
+        "Shrek 2"
+      ]
+    },
+    {
+      "id": 23880,
+      "name": "Steven Seagal",
+      "popularity": 2.9,
+      "isAlive": true,
+      "birthYear": 1952,
+      "deathDate": null,
+      "deathAge": null,
+      "profilePath": "/fGNIEpn3JqOckY3ahnJX9x3qA94.jpg",
+      "knownFor": [
+        "Machete",
+        "Under Siege",
+        "Never Say Never Again"
+      ]
+    },
+    {
+      "id": 21462,
+      "name": "Raquel Welch",
       "popularity": 1.7,
       "isAlive": false,
-      "birthYear": 1962,
-      "deathDate": "2023-12-11",
-      "deathAge": 61,
-      "profilePath": "/zdemT9c1U4Muxf7hi0iFq2zHNLd.jpg",
-      "knownFor": [
-        "Fantastic Four: Rise of the Silver Surfer",
-        "House",
-        "The Mist"
-      ]
-    },
-    {
-      "id": 23220,
-      "name": "Cliff Richard",
-      "popularity": 0.6,
-      "isAlive": true,
       "birthYear": 1940,
-      "deathDate": null,
-      "deathAge": null,
-      "profilePath": "/6GFjqrMxg1DNV6AU7HHn00p6wdj.jpg",
+      "deathDate": "2023-02-15",
+      "deathAge": 82,
+      "profilePath": "/UfsFJdj8vi9kHcY3HAzBS0zVKp.jpg",
       "knownFor": [
-        "Top Gear",
-        "The Graham Norton Show",
-        "Thunderbirds Are GO"
-      ]
-    },
-    {
-      "id": 658,
-      "name": "Alfred Molina",
-      "popularity": 3.2,
-      "isAlive": true,
-      "birthYear": 1953,
-      "deathDate": null,
-      "deathAge": null,
-      "profilePath": "/nJo91Czesn6z0d0pkfbDoVZY3sg.jpg",
-      "knownFor": [
-        "Spider-Man: No Way Home",
-        "Spider-Man 2",
-        "Raiders of the Lost Ark"
-      ]
-    },
-    {
-      "id": 2710,
-      "name": "James Cameron",
-      "popularity": 3.9,
-      "isAlive": true,
-      "birthYear": 1954,
-      "deathDate": null,
-      "deathAge": null,
-      "profilePath": "/9NAZnTjBQ9WcXAQEzZpKy4vdQto.jpg",
-      "knownFor": [
-        "Avatar",
-        "Titanic",
-        "Gravity"
-      ]
-    },
-    {
-      "id": 19728,
-      "name": "Mark Harmon",
-      "popularity": 2.6,
-      "isAlive": true,
-      "birthYear": 1951,
-      "deathDate": null,
-      "deathAge": null,
-      "profilePath": "/jDRXlmBItH9IyXk9UhafpOSBIq7.jpg",
-      "knownFor": [
-        "Fear and Loathing in Las Vegas",
-        "Family Guy",
-        "Freaky Friday"
+        "Legally Blonde",
+        "Naked Gun 33⅓: The Final Insult",
+        "Seinfeld"
       ]
     }
   ]
