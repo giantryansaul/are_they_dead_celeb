@@ -1,79 +1,79 @@
 {
-  "generatedAt": "2026-11-29T07:08:05.607Z",
+  "generatedAt": "2026-11-30T07:56:50.320Z",
   "celebrities": [
     {
-      "id": 31070,
-      "name": "Ryan O'Neal",
-      "popularity": 1.4,
+      "id": 172069,
+      "name": "Chadwick Boseman",
+      "popularity": 2.7,
       "isAlive": false,
-      "birthYear": 1941,
-      "deathDate": "2023-12-08",
-      "deathAge": 82,
-      "profilePath": "/fVOj551i42ZlmBr3BvRKvfj7Mdj.jpg",
+      "birthYear": 1976,
+      "deathDate": "2020-08-28",
+      "deathAge": 43,
+      "profilePath": "/nL16SKfyP1b7Hk6LsuWiqMfbdb8.jpg",
       "knownFor": [
-        "Bones",
-        "Barry Lyndon",
-        "Desperate Housewives"
+        "Avengers: Infinity War",
+        "Avengers: Endgame",
+        "Captain America: Civil War"
       ]
     },
     {
-      "id": 14408,
-      "name": "Matthew Perry",
-      "popularity": 2.8,
+      "id": 33663,
+      "name": "Donald Trump",
+      "popularity": 2.3,
+      "isAlive": true,
+      "birthYear": 1946,
+      "deathDate": null,
+      "deathAge": null,
+      "profilePath": "/oDmVFoqIzxOyZejGjy3J5QrUmjM.jpg",
+      "knownFor": [
+        "Home Alone 2: Lost in New York",
+        "BlacKkKlansman",
+        "American Horror Story"
+      ]
+    },
+    {
+      "id": 12898,
+      "name": "Tim Allen",
+      "popularity": 3.6,
+      "isAlive": true,
+      "birthYear": 1953,
+      "deathDate": null,
+      "deathAge": null,
+      "profilePath": "/k8XPNHBO459FaqkqqM4tfX5GMKk.jpg",
+      "knownFor": [
+        "Toy Story",
+        "Toy Story 3",
+        "Cars"
+      ]
+    },
+    {
+      "id": 1224484,
+      "name": "Calvin Klein",
+      "popularity": 0.3,
+      "isAlive": true,
+      "birthYear": 1942,
+      "deathDate": null,
+      "deathAge": null,
+      "profilePath": "/ovBFrenNX1MMMCc9AV3fZc1ysy5.jpg",
+      "knownFor": [
+        "30 Rock",
+        "Studio 54",
+        "Pretty Baby: Brooke Shields"
+      ]
+    },
+    {
+      "id": 71675,
+      "name": "Nicholas Brendon",
+      "popularity": 0.9,
       "isAlive": false,
-      "birthYear": 1969,
-      "deathDate": "2023-10-28",
+      "birthYear": 1971,
+      "deathDate": "2026-03-20",
       "deathAge": 54,
-      "profilePath": "/ecDzkLWPV1z0x31I1GTjNmLxAHk.jpg",
+      "profilePath": "/6O5sg97Fv07EzdWjpoq3lb8KnTM.jpg",
       "knownFor": [
-        "The Simpsons",
-        "Friends",
-        "17 Again"
-      ]
-    },
-    {
-      "id": 8930,
-      "name": "John Cleese",
-      "popularity": 2.4,
-      "isAlive": true,
-      "birthYear": 1939,
-      "deathDate": null,
-      "deathAge": null,
-      "profilePath": "/nQpBf77cStmR35V0XOinm2zZMWG.jpg",
-      "knownFor": [
-        "Harry Potter and the Philosopher's Stone",
-        "Harry Potter and the Chamber of Secrets",
-        "Shrek 2"
-      ]
-    },
-    {
-      "id": 23880,
-      "name": "Steven Seagal",
-      "popularity": 2.9,
-      "isAlive": true,
-      "birthYear": 1952,
-      "deathDate": null,
-      "deathAge": null,
-      "profilePath": "/fGNIEpn3JqOckY3ahnJX9x3qA94.jpg",
-      "knownFor": [
-        "Machete",
-        "Under Siege",
-        "Never Say Never Again"
-      ]
-    },
-    {
-      "id": 21462,
-      "name": "Raquel Welch",
-      "popularity": 1.7,
-      "isAlive": false,
-      "birthYear": 1940,
-      "deathDate": "2023-02-15",
-      "deathAge": 82,
-      "profilePath": "/UfsFJdj8vi9kHcY3HAzBS0zVKp.jpg",
-      "knownFor": [
-        "Legally Blonde",
-        "Naked Gun 33⅓: The Final Insult",
-        "Seinfeld"
+        "Criminal Minds",
+        "Coherence",
+        "Buffy the Vampire Slayer"
       ]
     }
   ]
