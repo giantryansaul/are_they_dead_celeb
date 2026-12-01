@@ -1,79 +1,79 @@
 {
-  "generatedAt": "2026-11-30T07:56:50.320Z",
+  "generatedAt": "2026-12-01T15:52:17.852Z",
   "celebrities": [
     {
-      "id": 172069,
-      "name": "Chadwick Boseman",
-      "popularity": 2.7,
+      "id": 3085,
+      "name": "James Caan",
+      "popularity": 3.1,
+      "isAlive": false,
+      "birthYear": 1940,
+      "deathDate": "2022-07-06",
+      "deathAge": 82,
+      "profilePath": "/z2Lz3rtxZ7aJjzBUkCnExvo8stn.jpg",
+      "knownFor": [
+        "The Godfather",
+        "The Godfather Part II",
+        "The Simpsons"
+      ]
+    },
+    {
+      "id": 67274,
+      "name": "Dolly Parton",
+      "popularity": 2,
+      "isAlive": false,
+      "birthYear": 1946,
+      "deathDate": "2026-08-25",
+      "deathAge": 80,
+      "profilePath": "/4fnvjhfjqJl2Qx8Rcl1NUd76NIn.jpg",
+      "knownFor": [
+        "The Simpsons",
+        "Gnomeo & Juliet",
+        "Buffy the Vampire Slayer"
+      ]
+    },
+    {
+      "id": 14414,
+      "name": "Kareem Abdul-Jabbar",
+      "popularity": 1,
+      "isAlive": true,
+      "birthYear": 1947,
+      "deathDate": null,
+      "deathAge": null,
+      "profilePath": "/aMbhI6nWjU3MkUhw9IIKnJz7UiX.jpg",
+      "knownFor": [
+        "The Big Bang Theory",
+        "The Simpsons",
+        "Glass Onion: A Knives Out Mystery"
+      ]
+    },
+    {
+      "id": 108661,
+      "name": "Chester Bennington",
+      "popularity": 0.8,
       "isAlive": false,
       "birthYear": 1976,
-      "deathDate": "2020-08-28",
-      "deathAge": 43,
-      "profilePath": "/nL16SKfyP1b7Hk6LsuWiqMfbdb8.jpg",
+      "deathDate": "2017-07-20",
+      "deathAge": 41,
+      "profilePath": "/2PSnbJ2v1qsOlPg0A7pLECDCYXI.jpg",
       "knownFor": [
-        "Avengers: Infinity War",
-        "Avengers: Endgame",
-        "Captain America: Civil War"
+        "The Matrix Reloaded",
+        "Crank",
+        "Saw 3D"
       ]
     },
     {
-      "id": 33663,
-      "name": "Donald Trump",
-      "popularity": 2.3,
-      "isAlive": true,
-      "birthYear": 1946,
-      "deathDate": null,
-      "deathAge": null,
-      "profilePath": "/oDmVFoqIzxOyZejGjy3J5QrUmjM.jpg",
-      "knownFor": [
-        "Home Alone 2: Lost in New York",
-        "BlacKkKlansman",
-        "American Horror Story"
-      ]
-    },
-    {
-      "id": 12898,
-      "name": "Tim Allen",
-      "popularity": 3.6,
-      "isAlive": true,
-      "birthYear": 1953,
-      "deathDate": null,
-      "deathAge": null,
-      "profilePath": "/k8XPNHBO459FaqkqqM4tfX5GMKk.jpg",
-      "knownFor": [
-        "Toy Story",
-        "Toy Story 3",
-        "Cars"
-      ]
-    },
-    {
-      "id": 1224484,
-      "name": "Calvin Klein",
-      "popularity": 0.3,
-      "isAlive": true,
-      "birthYear": 1942,
-      "deathDate": null,
-      "deathAge": null,
-      "profilePath": "/ovBFrenNX1MMMCc9AV3fZc1ysy5.jpg",
-      "knownFor": [
-        "30 Rock",
-        "Studio 54",
-        "Pretty Baby: Brooke Shields"
-      ]
-    },
-    {
-      "id": 71675,
-      "name": "Nicholas Brendon",
-      "popularity": 0.9,
+      "id": 62036,
+      "name": "Robert Carradine",
+      "popularity": 1.1,
       "isAlive": false,
-      "birthYear": 1971,
-      "deathDate": "2026-03-20",
-      "deathAge": 54,
-      "profilePath": "/6O5sg97Fv07EzdWjpoq3lb8KnTM.jpg",
+      "birthYear": 1954,
+      "deathDate": "2026-02-23",
+      "deathAge": 71,
+      "profilePath": "/kQrhmy4WKxFP8Zz8H3CUosHrhPp.jpg",
       "knownFor": [
-        "Criminal Minds",
-        "Coherence",
-        "Buffy the Vampire Slayer"
+        "Django Unchained",
+        "Mean Streets",
+        "Escape from L.A."
       ]
     }
   ]
