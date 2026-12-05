@@ -1,79 +1,79 @@
 {
-  "generatedAt": "2026-12-04T00:55:35.008Z",
+  "generatedAt": "2026-12-05T07:28:37.056Z",
   "celebrities": [
     {
-      "id": 9208,
-      "name": "Robert Wagner",
-      "popularity": 2.4,
-      "isAlive": true,
-      "birthYear": 1930,
-      "deathDate": null,
-      "deathAge": null,
-      "profilePath": "/dgIN3MrOfX8Q4pzchO58dhMgrFb.jpg",
+      "id": 140152,
+      "name": "Pelé",
+      "popularity": 0.7,
+      "isAlive": false,
+      "birthYear": 1940,
+      "deathDate": "2022-12-29",
+      "deathAge": 82,
+      "profilePath": "/e5M1Jn4ugSmWvuNPuHteDDcb40P.jpg",
       "knownFor": [
-        "The Simpsons",
-        "What Happened to Monday",
-        "Austin Powers: International Man of Mystery"
+        "Pelé: Birth of a Legend",
+        "Escape to Victory",
+        "Diego Maradona"
       ]
     },
     {
-      "id": 9274,
-      "name": "James Brolin",
+      "id": 776,
+      "name": "Eddie Murphy",
+      "popularity": 4.2,
+      "isAlive": true,
+      "birthYear": 1961,
+      "deathDate": null,
+      "deathAge": null,
+      "profilePath": "/qgjMfefsKwSYsyCaIX46uyOXIpy.jpg",
+      "knownFor": [
+        "Shrek",
+        "Shrek 2",
+        "Mulan"
+      ]
+    },
+    {
+      "id": 3087,
+      "name": "Robert Duvall",
+      "popularity": 3.3,
+      "isAlive": false,
+      "birthYear": 1931,
+      "deathDate": "2026-02-15",
+      "deathAge": 95,
+      "profilePath": "/3tcKxC5Sc3DJ6XPDKKC2EAomEWn.jpg",
+      "knownFor": [
+        "The Godfather",
+        "The Godfather Part II",
+        "Apocalypse Now"
+      ]
+    },
+    {
+      "id": 10400,
+      "name": "Barbra Streisand",
       "popularity": 2,
       "isAlive": true,
-      "birthYear": 1940,
+      "birthYear": 1942,
       "deathDate": null,
       "deathAge": null,
-      "profilePath": "/rNboIDJ2WfqE6vdTLWevG9pMNNn.jpg",
+      "profilePath": "/fno2WhZfI5G6gdD88H5POLyv7eV.jpg",
       "knownFor": [
-        "Catch Me If You Can",
-        "True Grit",
-        "Law & Order: Special Victims Unit"
+        "Meet the Fockers",
+        "Modern Family",
+        "Little Fockers"
       ]
     },
     {
-      "id": 34257,
-      "name": "Anthony Stewart Head",
-      "popularity": 1.3,
-      "isAlive": false,
-      "birthYear": 1954,
-      "deathDate": "2026-06-01",
-      "deathAge": 72,
-      "profilePath": "/eRfRWnoipu1Tx84fcuOEdfR87qb.jpg",
-      "knownFor": [
-        "Sweeney Todd: The Demon Barber of Fleet Street",
-        "Percy Jackson: Sea of Monsters",
-        "Ghost Rider: Spirit of Vengeance"
-      ]
-    },
-    {
-      "id": 9594,
-      "name": "Katharine Ross",
+      "id": 10823,
+      "name": "Kris Kristofferson",
       "popularity": 1.6,
-      "isAlive": true,
-      "birthYear": 1940,
-      "deathDate": null,
-      "deathAge": null,
-      "profilePath": "/cfWayhVkjcHuXIJOYnDCJxvWp2B.jpg",
+      "isAlive": false,
+      "birthYear": 1936,
+      "deathDate": "2024-09-28",
+      "deathAge": 88,
+      "profilePath": "/efD2Uu8QYBN7ZWSFa79mm3Pkk4L.jpg",
       "knownFor": [
-        "Donnie Darko",
-        "The Graduate",
-        "Butch Cassidy and the Sundance Kid"
-      ]
-    },
-    {
-      "id": 5823,
-      "name": "Julie Andrews",
-      "popularity": 3.2,
-      "isAlive": true,
-      "birthYear": 1935,
-      "deathDate": null,
-      "deathAge": null,
-      "profilePath": "/91g4bXFAEq3l6fBxUSBVlRAfSZd.jpg",
-      "knownFor": [
-        "Despicable Me",
-        "Aquaman",
-        "Shrek 2"
+        "Taxi Driver",
+        "Blade",
+        "Blade II"
       ]
     }
   ]
