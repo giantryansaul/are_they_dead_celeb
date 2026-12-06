@@ -1,79 +1,79 @@
 {
-  "generatedAt": "2026-12-05T07:28:37.056Z",
+  "generatedAt": "2026-12-06T07:15:18.484Z",
   "celebrities": [
     {
-      "id": 140152,
-      "name": "Pelé",
-      "popularity": 0.7,
-      "isAlive": false,
-      "birthYear": 1940,
-      "deathDate": "2022-12-29",
-      "deathAge": 82,
-      "profilePath": "/e5M1Jn4ugSmWvuNPuHteDDcb40P.jpg",
-      "knownFor": [
-        "Pelé: Birth of a Legend",
-        "Escape to Victory",
-        "Diego Maradona"
-      ]
-    },
-    {
-      "id": 776,
-      "name": "Eddie Murphy",
-      "popularity": 4.2,
+      "id": 12900,
+      "name": "Wallace Shawn",
+      "popularity": 3.1,
       "isAlive": true,
-      "birthYear": 1961,
+      "birthYear": 1943,
       "deathDate": null,
       "deathAge": null,
-      "profilePath": "/qgjMfefsKwSYsyCaIX46uyOXIpy.jpg",
+      "profilePath": "/wVaM1WlFKDce4esThwL4XtNLhOe.jpg",
       "knownFor": [
-        "Shrek",
-        "Shrek 2",
-        "Mulan"
+        "Toy Story",
+        "Monsters, Inc.",
+        "The Incredibles"
       ]
     },
     {
-      "id": 3087,
-      "name": "Robert Duvall",
-      "popularity": 3.3,
+      "id": 7470,
+      "name": "Meat Loaf",
+      "popularity": 1.4,
       "isAlive": false,
-      "birthYear": 1931,
-      "deathDate": "2026-02-15",
-      "deathAge": 95,
-      "profilePath": "/3tcKxC5Sc3DJ6XPDKKC2EAomEWn.jpg",
+      "birthYear": 1947,
+      "deathDate": "2022-01-20",
+      "deathAge": 74,
+      "profilePath": "/1zkohpaG3my4qQAZGVgzgPuXwZ6.jpg",
       "knownFor": [
-        "The Godfather",
-        "The Godfather Part II",
-        "Apocalypse Now"
+        "Fight Club",
+        "House",
+        "Sausage Party"
       ]
     },
     {
-      "id": 10400,
-      "name": "Barbra Streisand",
-      "popularity": 2,
-      "isAlive": true,
-      "birthYear": 1942,
-      "deathDate": null,
-      "deathAge": null,
-      "profilePath": "/fno2WhZfI5G6gdD88H5POLyv7eV.jpg",
-      "knownFor": [
-        "Meet the Fockers",
-        "Modern Family",
-        "Little Fockers"
-      ]
-    },
-    {
-      "id": 10823,
-      "name": "Kris Kristofferson",
+      "id": 4004,
+      "name": "Jeffrey Jones",
       "popularity": 1.6,
-      "isAlive": false,
-      "birthYear": 1936,
-      "deathDate": "2024-09-28",
-      "deathAge": 88,
-      "profilePath": "/efD2Uu8QYBN7ZWSFa79mm3Pkk4L.jpg",
+      "isAlive": true,
+      "birthYear": 1946,
+      "deathDate": null,
+      "deathAge": null,
+      "profilePath": "/zLodpqWUb9OzQLpK1ZY9im1Lh0p.jpg",
       "knownFor": [
-        "Taxi Driver",
-        "Blade",
-        "Blade II"
+        "Beetlejuice",
+        "Sleepy Hollow",
+        "The Devil's Advocate"
+      ]
+    },
+    {
+      "id": 13472,
+      "name": "Tim Curry",
+      "popularity": 4.3,
+      "isAlive": false,
+      "birthYear": 1946,
+      "deathDate": "2026-08-25",
+      "deathAge": 80,
+      "profilePath": "/8ZsGg3N3OZgxshqLOtA2kl5ckOP.jpg",
+      "knownFor": [
+        "Home Alone 2: Lost in New York",
+        "Scary Movie 2",
+        "Charlie's Angels"
+      ]
+    },
+    {
+      "id": 3896,
+      "name": "Liam Neeson",
+      "popularity": 6.9,
+      "isAlive": true,
+      "birthYear": 1952,
+      "deathDate": null,
+      "deathAge": null,
+      "profilePath": "/sRLev3wJioBgun3ZoeAUFpkLy0D.jpg",
+      "knownFor": [
+        "The Dark Knight Rises",
+        "Batman Begins",
+        "Schindler's List"
       ]
     }
   ]
