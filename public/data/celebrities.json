@@ -1,79 +1,79 @@
 {
-  "generatedAt": "2026-12-06T07:15:18.484Z",
+  "generatedAt": "2026-12-07T07:49:59.065Z",
   "celebrities": [
     {
-      "id": 12900,
-      "name": "Wallace Shawn",
-      "popularity": 3.1,
-      "isAlive": true,
-      "birthYear": 1943,
-      "deathDate": null,
-      "deathAge": null,
-      "profilePath": "/wVaM1WlFKDce4esThwL4XtNLhOe.jpg",
-      "knownFor": [
-        "Toy Story",
-        "Monsters, Inc.",
-        "The Incredibles"
-      ]
-    },
-    {
-      "id": 7470,
-      "name": "Meat Loaf",
-      "popularity": 1.4,
+      "id": 19540,
+      "name": "Peter Cullen",
+      "popularity": 2.5,
       "isAlive": false,
-      "birthYear": 1947,
-      "deathDate": "2022-01-20",
-      "deathAge": 74,
-      "profilePath": "/1zkohpaG3my4qQAZGVgzgPuXwZ6.jpg",
+      "birthYear": 1941,
+      "deathDate": "2026-08-26",
+      "deathAge": 85,
+      "profilePath": "/9Snf4fBUkk5MrAjqtNtgZRJYJbj.jpg",
       "knownFor": [
-        "Fight Club",
-        "House",
-        "Sausage Party"
+        "Transformers",
+        "Predator",
+        "Transformers: Revenge of the Fallen"
       ]
     },
     {
-      "id": 4004,
-      "name": "Jeffrey Jones",
-      "popularity": 1.6,
-      "isAlive": true,
-      "birthYear": 1946,
-      "deathDate": null,
-      "deathAge": null,
-      "profilePath": "/zLodpqWUb9OzQLpK1ZY9im1Lh0p.jpg",
-      "knownFor": [
-        "Beetlejuice",
-        "Sleepy Hollow",
-        "The Devil's Advocate"
-      ]
-    },
-    {
-      "id": 13472,
-      "name": "Tim Curry",
-      "popularity": 4.3,
+      "id": 21037,
+      "name": "Prince",
+      "popularity": 1.1,
       "isAlive": false,
-      "birthYear": 1946,
-      "deathDate": "2026-08-25",
-      "deathAge": 80,
-      "profilePath": "/8ZsGg3N3OZgxshqLOtA2kl5ckOP.jpg",
+      "birthYear": 1958,
+      "deathDate": "2016-04-21",
+      "deathAge": 57,
+      "profilePath": "/5HPqjSXEQukk6ta8v1i9mPHUeqk.jpg",
       "knownFor": [
-        "Home Alone 2: Lost in New York",
-        "Scary Movie 2",
-        "Charlie's Angels"
+        "Batman",
+        "BlacKkKlansman",
+        "Happy Feet"
       ]
     },
     {
-      "id": 3896,
-      "name": "Liam Neeson",
-      "popularity": 6.9,
+      "id": 3392,
+      "name": "Michael Douglas",
+      "popularity": 4.1,
       "isAlive": true,
-      "birthYear": 1952,
+      "birthYear": 1944,
       "deathDate": null,
       "deathAge": null,
-      "profilePath": "/sRLev3wJioBgun3ZoeAUFpkLy0D.jpg",
+      "profilePath": "/kVYGPIZowzXLEQfAGUNOqKjAbBb.jpg",
       "knownFor": [
-        "The Dark Knight Rises",
-        "Batman Begins",
-        "Schindler's List"
+        "Avengers: Endgame",
+        "Ant-Man",
+        "Ant-Man and the Wasp"
+      ]
+    },
+    {
+      "id": 19210,
+      "name": "James Van Der Beek",
+      "popularity": 2,
+      "isAlive": false,
+      "birthYear": 1977,
+      "deathDate": "2026-02-11",
+      "deathAge": 48,
+      "profilePath": "/romoF6aNi4v9UcUqRSElfeDvBuJ.jpg",
+      "knownFor": [
+        "Scary Movie",
+        "How I Met Your Mother",
+        "Law & Order: Special Victims Unit"
+      ]
+    },
+    {
+      "id": 191179,
+      "name": "Carole King",
+      "popularity": 0.6,
+      "isAlive": true,
+      "birthYear": 1942,
+      "deathDate": null,
+      "deathAge": null,
+      "profilePath": "/iSN0AVzur7LQuUQxeXPfzNsmLck.jpg",
+      "knownFor": [
+        "Gilmore Girls",
+        "Saturday Night Live",
+        "Respect"
       ]
     }
   ]
