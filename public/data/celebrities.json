@@ -1,79 +1,79 @@
 {
-  "generatedAt": "2026-12-07T07:49:59.065Z",
+  "generatedAt": "2026-12-08T10:47:59.779Z",
   "celebrities": [
     {
-      "id": 19540,
-      "name": "Peter Cullen",
-      "popularity": 2.5,
-      "isAlive": false,
-      "birthYear": 1941,
-      "deathDate": "2026-08-26",
-      "deathAge": 85,
-      "profilePath": "/9Snf4fBUkk5MrAjqtNtgZRJYJbj.jpg",
-      "knownFor": [
-        "Transformers",
-        "Predator",
-        "Transformers: Revenge of the Fallen"
-      ]
-    },
-    {
-      "id": 21037,
-      "name": "Prince",
-      "popularity": 1.1,
-      "isAlive": false,
-      "birthYear": 1958,
-      "deathDate": "2016-04-21",
-      "deathAge": 57,
-      "profilePath": "/5HPqjSXEQukk6ta8v1i9mPHUeqk.jpg",
-      "knownFor": [
-        "Batman",
-        "BlacKkKlansman",
-        "Happy Feet"
-      ]
-    },
-    {
-      "id": 3392,
-      "name": "Michael Douglas",
-      "popularity": 4.1,
+      "id": 1428,
+      "name": "Mick Jagger",
+      "popularity": 2.8,
       "isAlive": true,
-      "birthYear": 1944,
+      "birthYear": 1943,
       "deathDate": null,
       "deathAge": null,
-      "profilePath": "/kVYGPIZowzXLEQfAGUNOqKjAbBb.jpg",
+      "profilePath": "/wDanhh7Z94tI0kdWJ1YFZK1UV5O.jpg",
       "knownFor": [
-        "Avengers: Endgame",
-        "Ant-Man",
-        "Ant-Man and the Wasp"
+        "The Simpsons",
+        "The Bank Job",
+        "Slow Horses"
       ]
     },
     {
-      "id": 19210,
-      "name": "James Van Der Beek",
-      "popularity": 2,
+      "id": 3092,
+      "name": "Diane Keaton",
+      "popularity": 3.3,
       "isAlive": false,
-      "birthYear": 1977,
-      "deathDate": "2026-02-11",
-      "deathAge": 48,
-      "profilePath": "/romoF6aNi4v9UcUqRSElfeDvBuJ.jpg",
+      "birthYear": 1946,
+      "deathDate": "2025-10-11",
+      "deathAge": 79,
+      "profilePath": "/A8B3BsFgbmw2WEmJuQX38qeU9eR.jpg",
       "knownFor": [
-        "Scary Movie",
-        "How I Met Your Mother",
-        "Law & Order: Special Victims Unit"
+        "The Godfather",
+        "The Godfather Part II",
+        "Finding Dory"
       ]
     },
     {
-      "id": 191179,
-      "name": "Carole King",
-      "popularity": 0.6,
+      "id": 6587,
+      "name": "Diane Ladd",
+      "popularity": 1.7,
+      "isAlive": false,
+      "birthYear": 1935,
+      "deathDate": "2025-11-03",
+      "deathAge": 89,
+      "profilePath": "/l09hDywACsXFkmSy7d8V2YJiRNW.jpg",
+      "knownFor": [
+        "Chinatown",
+        "Joy",
+        "Young Sheldon"
+      ]
+    },
+    {
+      "id": 488,
+      "name": "Steven Spielberg",
+      "popularity": 5.6,
       "isAlive": true,
-      "birthYear": 1942,
+      "birthYear": 1946,
       "deathDate": null,
       "deathAge": null,
-      "profilePath": "/iSN0AVzur7LQuUQxeXPfzNsmLck.jpg",
+      "profilePath": "/tZxcg19YQ3e8fJ0pOs7hjlnmmr6.jpg",
       "knownFor": [
-        "Gilmore Girls",
-        "Saturday Night Live",
-        "Respect"
+        "Back to the Future",
+        "Jurassic World",
+        "Shrek"
+      ]
+    },
+    {
+      "id": 4783,
+      "name": "Sam Neill",
+      "popularity": 5.2,
+      "isAlive": false,
+      "birthYear": 1947,
+      "deathDate": "2026-07-13",
+      "deathAge": 78,
+      "profilePath": "/iIfuxalf37xUayuGyK0zG7z6WEZ.jpg",
+      "knownFor": [
+        "Thor: Ragnarok",
+        "Jurassic Park",
+        "Rick and Morty"
       ]
     }
   ]
