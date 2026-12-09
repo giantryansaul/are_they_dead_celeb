@@ -1,79 +1,79 @@
 {
-  "generatedAt": "2026-12-08T10:47:59.779Z",
+  "generatedAt": "2026-12-09T11:02:34.318Z",
   "celebrities": [
     {
-      "id": 1428,
-      "name": "Mick Jagger",
-      "popularity": 2.8,
+      "id": 3905,
+      "name": "William H. Macy",
+      "popularity": 3.8,
       "isAlive": true,
-      "birthYear": 1943,
+      "birthYear": 1950,
       "deathDate": null,
       "deathAge": null,
-      "profilePath": "/wDanhh7Z94tI0kdWJ1YFZK1UV5O.jpg",
+      "profilePath": "/hdVEGSrP8qWlJnt0v5vSVcGOjy7.jpg",
       "knownFor": [
         "The Simpsons",
-        "The Bank Job",
-        "Slow Horses"
+        "Room",
+        "Fargo"
       ]
     },
     {
-      "id": 3092,
-      "name": "Diane Keaton",
-      "popularity": 3.3,
+      "id": 49961,
+      "name": "Michelle Trachtenberg",
+      "popularity": 2.8,
       "isAlive": false,
-      "birthYear": 1946,
-      "deathDate": "2025-10-11",
-      "deathAge": 79,
-      "profilePath": "/A8B3BsFgbmw2WEmJuQX38qeU9eR.jpg",
+      "birthYear": 1985,
+      "deathDate": "2025-02-26",
+      "deathAge": 39,
+      "profilePath": "/8eb8ts6E7gM5SgEFn8VcXfGc39r.jpg",
       "knownFor": [
-        "The Godfather",
-        "The Godfather Part II",
-        "Finding Dory"
+        "House",
+        "17 Again",
+        "Criminal Minds"
       ]
     },
     {
-      "id": 6587,
-      "name": "Diane Ladd",
-      "popularity": 1.7,
-      "isAlive": false,
-      "birthYear": 1935,
-      "deathDate": "2025-11-03",
-      "deathAge": 89,
-      "profilePath": "/l09hDywACsXFkmSy7d8V2YJiRNW.jpg",
-      "knownFor": [
-        "Chinatown",
-        "Joy",
-        "Young Sheldon"
-      ]
-    },
-    {
-      "id": 488,
-      "name": "Steven Spielberg",
-      "popularity": 5.6,
+      "id": 16619,
+      "name": "Mr. T",
+      "popularity": 1.9,
       "isAlive": true,
-      "birthYear": 1946,
+      "birthYear": 1952,
       "deathDate": null,
       "deathAge": null,
-      "profilePath": "/tZxcg19YQ3e8fJ0pOs7hjlnmmr6.jpg",
+      "profilePath": "/pJbHlEsrhyW8dptDwBdXpoY9EmQ.jpg",
       "knownFor": [
-        "Back to the Future",
-        "Jurassic World",
-        "Shrek"
+        "The Simpsons",
+        "Cloudy with a Chance of Meatballs",
+        "The Blues Brothers"
       ]
     },
     {
-      "id": 4783,
-      "name": "Sam Neill",
-      "popularity": 5.2,
+      "id": 51576,
+      "name": "Chuck Norris",
+      "popularity": 2.5,
       "isAlive": false,
-      "birthYear": 1947,
-      "deathDate": "2026-07-13",
-      "deathAge": 78,
-      "profilePath": "/iIfuxalf37xUayuGyK0zG7z6WEZ.jpg",
+      "birthYear": 1940,
+      "deathDate": "2026-03-19",
+      "deathAge": 86,
+      "profilePath": "/m3uLikdhi9qObRvGVHsKX5H93lR.jpg",
       "knownFor": [
-        "Thor: Ragnarok",
-        "Jurassic Park",
-        "Rick and Morty"
+        "The Expendables 2",
+        "DodgeBall: A True Underdog Story",
+        "Hawaii Five-0"
+      ]
+    },
+    {
+      "id": 18892,
+      "name": "Goldie Hawn",
+      "popularity": 3,
+      "isAlive": true,
+      "birthYear": 1945,
+      "deathDate": null,
+      "deathAge": null,
+      "profilePath": "/fz4VjpUJO5i0BHhEgLs9HAUD2fJ.jpg",
+      "knownFor": [
+        "Death Becomes Her",
+        "The Christmas Chronicles",
+        "The Christmas Chronicles: Part Two"
       ]
     }
   ]
