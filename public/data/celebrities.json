@@ -1,79 +1,79 @@
 {
-  "generatedAt": "2026-12-10T14:16:44.592Z",
+  "generatedAt": "2026-12-11T14:53:02.241Z",
   "celebrities": [
     {
-      "id": 1459,
-      "name": "Tina Turner",
-      "popularity": 1.4,
-      "isAlive": false,
-      "birthYear": 1939,
-      "deathDate": "2023-05-24",
-      "deathAge": 83,
-      "profilePath": "/rqL6OCQi5IzZPYCZPvtqbKNUKGA.jpg",
-      "knownFor": [
-        "Cruella",
-        "Brother Bear",
-        "GoldenEye"
-      ]
-    },
-    {
-      "id": 11164,
-      "name": "Kelly Preston",
-      "popularity": 2.6,
-      "isAlive": false,
-      "birthYear": 1962,
-      "deathDate": "2020-07-12",
-      "deathAge": 57,
-      "profilePath": "/yyD9u0ziaHBrNs2eYx21pMG4Iq5.jpg",
-      "knownFor": [
-        "From Dusk Till Dawn",
-        "Jerry Maguire",
-        "The Last Song"
-      ]
-    },
-    {
-      "id": 2352372,
-      "name": "Angus Cloud",
-      "popularity": 1.1,
-      "isAlive": false,
-      "birthYear": 1998,
-      "deathDate": "2023-07-31",
-      "deathAge": 25,
-      "profilePath": "/cN3n9UBBtRASNLSibS8WUZD1d1A.jpg",
-      "knownFor": [
-        "Euphoria",
-        "Abigail",
-        "The Garfield Movie"
-      ]
-    },
-    {
-      "id": 4690,
-      "name": "Christopher Walken",
-      "popularity": 3.9,
+      "id": 589,
+      "name": "Daryl Hannah",
+      "popularity": 3.3,
       "isAlive": true,
-      "birthYear": 1943,
+      "birthYear": 1960,
       "deathDate": null,
       "deathAge": null,
-      "profilePath": "/ApgDL7nudR9T2GpjCG4vESgymO2.jpg",
+      "profilePath": "/hwjKABJKTUap1F3MK8bgm5YKPlK.jpg",
       "knownFor": [
-        "Pulp Fiction",
-        "Catch Me If You Can",
-        "Dune: Part Two"
+        "Kill Bill: Vol. 1",
+        "Blade Runner",
+        "Kill Bill: Vol. 2"
       ]
     },
     {
-      "id": 4135,
-      "name": "Robert Redford",
+      "id": 3027,
+      "name": "Stephen King",
+      "popularity": 4.2,
+      "isAlive": true,
+      "birthYear": 1947,
+      "deathDate": null,
+      "deathAge": null,
+      "profilePath": "/7r5nEzNanuEhmxtpsKE1uCBU5Jd.jpg",
+      "knownFor": [
+        "The Shawshank Redemption",
+        "IT",
+        "The Green Mile"
+      ]
+    },
+    {
+      "id": 87255,
+      "name": "Cyndi Lauper",
+      "popularity": 1.6,
+      "isAlive": true,
+      "birthYear": 1953,
+      "deathDate": null,
+      "deathAge": null,
+      "profilePath": "/gNVAWP5wuIlXjFkQmmePuTOX2NP.jpg",
+      "knownFor": [
+        "The Simpsons",
+        "The Goonies",
+        "Bones"
+      ]
+    },
+    {
+      "id": 11477,
+      "name": "Ray Liotta",
+      "popularity": 4.1,
+      "isAlive": false,
+      "birthYear": 1954,
+      "deathDate": "2022-05-26",
+      "deathAge": 67,
+      "profilePath": "/ve9sB0o1MYTaL2SXEisVW2RMkD5.jpg",
+      "knownFor": [
+        "GoodFellas",
+        "The Simpsons",
+        "Marriage Story"
+      ]
+    },
+    {
+      "id": 5602,
+      "name": "David Lynch",
       "popularity": 2.9,
       "isAlive": false,
-      "birthYear": 1936,
-      "deathDate": "2025-09-16",
-      "deathAge": 89,
-      "profilePath": "/m5ayL8ASLdaaFYzqJZNYvrKRuhD.jpg",
+      "birthYear": 1946,
+      "deathDate": "2025-01-15",
+      "deathAge": 78,
+      "profilePath": "/wwBzRDoIW6Ld64h6OkQ6ImCZKsR.jpg",
       "knownFor": [
-        "Avengers: Endgame",
-        "Captain America: The Winter Soldier",
-        "The Sting"
+        "Mulholland Drive",
+        "Family Guy",
+        "The Elephant Man"
       ]
     }
   ]
