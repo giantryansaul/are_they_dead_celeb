@@ -1,79 +1,79 @@
 {
-  "generatedAt": "2026-12-12T14:40:12.735Z",
+  "generatedAt": "2026-12-13T13:10:45.963Z",
   "celebrities": [
     {
-      "id": 15737,
-      "name": "Helen McCrory",
-      "popularity": 1.7,
-      "isAlive": false,
-      "birthYear": 1968,
-      "deathDate": "2021-04-16",
-      "deathAge": 52,
-      "profilePath": "/3FyO7Z8WigeCQsUpW4B1x3qfmFx.jpg",
-      "knownFor": [
-        "Harry Potter and the Deathly Hallows: Part 2",
-        "Harry Potter and the Half-Blood Prince",
-        "Harry Potter and the Deathly Hallows: Part 1"
-      ]
-    },
-    {
-      "id": 16376,
-      "name": "Larry David",
-      "popularity": 2.9,
-      "isAlive": true,
-      "birthYear": 1947,
-      "deathDate": null,
-      "deathAge": null,
-      "profilePath": "/ojPx93eaDcanOVi4AH14uAFwXhn.jpg",
-      "knownFor": [
-        "The Sopranos",
-        "Seinfeld",
-        "Whatever Works"
-      ]
-    },
-    {
-      "id": 1523704,
-      "name": "Pope Francis",
-      "popularity": 0.6,
-      "isAlive": false,
-      "birthYear": 1936,
-      "deathDate": "2025-04-21",
-      "deathAge": 88,
-      "profilePath": "/uHnuMXrJmAlUqu4w00CQV29FOR0.jpg",
-      "knownFor": [
-        "The Two Popes",
-        "Elle",
-        "The Vatican Tapes"
-      ]
-    },
-    {
-      "id": 10215,
-      "name": "Paul McCartney",
-      "popularity": 1.9,
-      "isAlive": true,
-      "birthYear": 1942,
-      "deathDate": null,
-      "deathAge": null,
-      "profilePath": "/6MR08WHN8MpQqdiZeNwdsO3oGLG.jpg",
-      "knownFor": [
-        "Pirates of the Caribbean: Dead Men Tell No Tales",
-        "The Simpsons",
-        "Vanilla Sky"
-      ]
-    },
-    {
-      "id": 1533,
-      "name": "Andie MacDowell",
-      "popularity": 6.6,
+      "id": 516,
+      "name": "Annette Bening",
+      "popularity": 4.3,
       "isAlive": true,
       "birthYear": 1958,
       "deathDate": null,
       "deathAge": null,
-      "profilePath": "/akeheO4i3cR1HpSU8yu9HrLcsKm.jpg",
+      "profilePath": "/kGslMAWcpv8MKzODhDRDkFE0uX7.jpg",
       "knownFor": [
-        "Groundhog Day",
-        "Ready or Not",
-        "Four Weddings and a Funeral"
+        "Captain Marvel",
+        "American Beauty",
+        "Mars Attacks!"
+      ]
+    },
+    {
+      "id": 5576,
+      "name": "Val Kilmer",
+      "popularity": 3.2,
+      "isAlive": false,
+      "birthYear": 1959,
+      "deathDate": "2025-04-01",
+      "deathAge": 65,
+      "profilePath": "/j2bJH6rxZkJJt8tHsBFMOxIVZdE.jpg",
+      "knownFor": [
+        "Top Gun: Maverick",
+        "Top Gun",
+        "Heat"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Carrie Fisher",
+      "popularity": 2.9,
+      "isAlive": false,
+      "birthYear": 1956,
+      "deathDate": "2016-12-27",
+      "deathAge": 60,
+      "profilePath": "/of4yHmryKPy92eeskUQ7MRmjC3l.jpg",
+      "knownFor": [
+        "Star Wars",
+        "Star Wars: The Force Awakens",
+        "The Empire Strikes Back"
+      ]
+    },
+    {
+      "id": 5296,
+      "name": "James Ransone",
+      "popularity": 1.7,
+      "isAlive": false,
+      "birthYear": 1979,
+      "deathDate": "2025-12-19",
+      "deathAge": 46,
+      "profilePath": "/n1O0RnxKPfxvVJUh13Gr0pPGlvd.jpg",
+      "knownFor": [
+        "IT Chapter Two",
+        "Inside Man",
+        "Sinister"
+      ]
+    },
+    {
+      "id": 3783,
+      "name": "Brigitte Bardot",
+      "popularity": 2.1,
+      "isAlive": false,
+      "birthYear": 1934,
+      "deathDate": "2025-12-28",
+      "deathAge": 91,
+      "profilePath": "/vqYOnEZyA3AO7sx3SxIFWYrggQJ.jpg",
+      "knownFor": [
+        "The Twelve Tasks of Asterix",
+        "Contempt",
+        "Masculin Féminin"
       ]
     }
   ]
