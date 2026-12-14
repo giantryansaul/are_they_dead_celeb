@@ -1,79 +1,79 @@
 {
-  "generatedAt": "2026-12-13T13:10:45.963Z",
+  "generatedAt": "2026-12-14T13:51:45.897Z",
   "celebrities": [
     {
-      "id": 516,
-      "name": "Annette Bening",
-      "popularity": 4.3,
-      "isAlive": true,
-      "birthYear": 1958,
-      "deathDate": null,
-      "deathAge": null,
-      "profilePath": "/kGslMAWcpv8MKzODhDRDkFE0uX7.jpg",
-      "knownFor": [
-        "Captain Marvel",
-        "American Beauty",
-        "Mars Attacks!"
-      ]
-    },
-    {
-      "id": 5576,
-      "name": "Val Kilmer",
-      "popularity": 3.2,
+      "id": 11803,
+      "name": "Peter Greene",
+      "popularity": 1.8,
       "isAlive": false,
       "birthYear": 1959,
-      "deathDate": "2025-04-01",
-      "deathAge": 65,
-      "profilePath": "/j2bJH6rxZkJJt8tHsBFMOxIVZdE.jpg",
+      "deathDate": "2025-12-12",
+      "deathAge": 66,
+      "profilePath": "/n49XdJsMwNRdc4qT9XVAGb3fIQW.jpg",
       "knownFor": [
-        "Top Gun: Maverick",
-        "Top Gun",
-        "Heat"
+        "Pulp Fiction",
+        "The Usual Suspects",
+        "The Mask"
       ]
     },
     {
-      "id": 4,
-      "name": "Carrie Fisher",
-      "popularity": 2.9,
-      "isAlive": false,
-      "birthYear": 1956,
-      "deathDate": "2016-12-27",
-      "deathAge": 60,
-      "profilePath": "/of4yHmryKPy92eeskUQ7MRmjC3l.jpg",
+      "id": 6905,
+      "name": "Bruce Dern",
+      "popularity": 3.4,
+      "isAlive": true,
+      "birthYear": 1936,
+      "deathDate": null,
+      "deathAge": null,
+      "profilePath": "/xh9e0AeDHsaiQWOhs3t7uPuSvb0.jpg",
       "knownFor": [
-        "Star Wars",
-        "Star Wars: The Force Awakens",
-        "The Empire Strikes Back"
+        "Django Unchained",
+        "The Hateful Eight",
+        "Once Upon a Time in... Hollywood"
       ]
     },
     {
-      "id": 5296,
-      "name": "James Ransone",
-      "popularity": 1.7,
-      "isAlive": false,
-      "birthYear": 1979,
-      "deathDate": "2025-12-19",
-      "deathAge": 46,
-      "profilePath": "/n1O0RnxKPfxvVJUh13Gr0pPGlvd.jpg",
+      "id": 15735,
+      "name": "Helen Mirren",
+      "popularity": 5.4,
+      "isAlive": true,
+      "birthYear": 1945,
+      "deathDate": null,
+      "deathAge": null,
+      "profilePath": "/y56z4xzud2UEO4uWsiUgUPfXx7t.jpg",
       "knownFor": [
-        "IT Chapter Two",
-        "Inside Man",
-        "Sinister"
+        "Barbie",
+        "Monsters University",
+        "The Fate of the Furious"
       ]
     },
     {
-      "id": 3783,
-      "name": "Brigitte Bardot",
-      "popularity": 2.1,
-      "isAlive": false,
-      "birthYear": 1934,
-      "deathDate": "2025-12-28",
-      "deathAge": 91,
-      "profilePath": "/vqYOnEZyA3AO7sx3SxIFWYrggQJ.jpg",
+      "id": 190,
+      "name": "Clint Eastwood",
+      "popularity": 7.1,
+      "isAlive": true,
+      "birthYear": 1930,
+      "deathDate": null,
+      "deathAge": null,
+      "profilePath": "/8TwdCfeOZH7ucRlfLZ6wObxa7cO.jpg",
       "knownFor": [
-        "The Twelve Tasks of Asterix",
-        "Contempt",
-        "Masculin Féminin"
+        "American Sniper",
+        "Gran Torino",
+        "Million Dollar Baby"
+      ]
+    },
+    {
+      "id": 8892,
+      "name": "Olivia Newton-John",
+      "popularity": 1.3,
+      "isAlive": false,
+      "birthYear": 1948,
+      "deathDate": "2022-08-08",
+      "deathAge": 73,
+      "profilePath": "/pPgHm4ToBirjWcuOTrEMxS82stP.jpg",
+      "knownFor": [
+        "Grease",
+        "Whisper of the Heart",
+        "Glee"
       ]
     }
   ]
