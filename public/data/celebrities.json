@@ -1,79 +1,79 @@
 {
-  "generatedAt": "2026-12-14T13:51:45.897Z",
+  "generatedAt": "2026-12-15T19:24:55.581Z",
   "celebrities": [
     {
-      "id": 11803,
-      "name": "Peter Greene",
+      "id": 13333,
+      "name": "Vanessa Redgrave",
       "popularity": 1.8,
-      "isAlive": false,
-      "birthYear": 1959,
-      "deathDate": "2025-12-12",
-      "deathAge": 66,
-      "profilePath": "/n49XdJsMwNRdc4qT9XVAGb3fIQW.jpg",
+      "isAlive": true,
+      "birthYear": 1937,
+      "deathDate": null,
+      "deathAge": null,
+      "profilePath": "/hBsjc7cW1DA0V6APwe3A7ESH3Lv.jpg",
       "knownFor": [
-        "Pulp Fiction",
-        "The Usual Suspects",
-        "The Mask"
+        "Mission: Impossible",
+        "Cars 2",
+        "Atonement"
       ]
     },
     {
-      "id": 6905,
-      "name": "Bruce Dern",
+      "id": 21986,
+      "name": "Reba McEntire",
+      "popularity": 1.4,
+      "isAlive": true,
+      "birthYear": 1955,
+      "deathDate": null,
+      "deathAge": null,
+      "profilePath": "/q4T5XDHzVepqQi4NoqI9GKJcD3s.jpg",
+      "knownFor": [
+        "Tremors",
+        "Young Sheldon",
+        "Spies in Disguise"
+      ]
+    },
+    {
+      "id": 8256,
+      "name": "Anne Heche",
+      "popularity": 2.7,
+      "isAlive": false,
+      "birthYear": 1969,
+      "deathDate": "2022-08-11",
+      "deathAge": 53,
+      "profilePath": "/65LVuA01bmKCmr8yqY2Ae3IgeC4.jpg",
+      "knownFor": [
+        "Donnie Brasco",
+        "The Other Guys",
+        "I Know What You Did Last Summer"
+      ]
+    },
+    {
+      "id": 5376,
+      "name": "Jean Smart",
+      "popularity": 3.7,
+      "isAlive": true,
+      "birthYear": 1951,
+      "deathDate": null,
+      "deathAge": null,
+      "profilePath": "/gOvEAOtrtedfgS7oQvPgHuJV4F8.jpg",
+      "knownFor": [
+        "The Accountant",
+        "A Simple Favor",
+        "Babylon"
+      ]
+    },
+    {
+      "id": 10978,
+      "name": "Maggie Smith",
       "popularity": 3.4,
-      "isAlive": true,
-      "birthYear": 1936,
-      "deathDate": null,
-      "deathAge": null,
-      "profilePath": "/xh9e0AeDHsaiQWOhs3t7uPuSvb0.jpg",
-      "knownFor": [
-        "Django Unchained",
-        "The Hateful Eight",
-        "Once Upon a Time in... Hollywood"
-      ]
-    },
-    {
-      "id": 15735,
-      "name": "Helen Mirren",
-      "popularity": 5.4,
-      "isAlive": true,
-      "birthYear": 1945,
-      "deathDate": null,
-      "deathAge": null,
-      "profilePath": "/y56z4xzud2UEO4uWsiUgUPfXx7t.jpg",
-      "knownFor": [
-        "Barbie",
-        "Monsters University",
-        "The Fate of the Furious"
-      ]
-    },
-    {
-      "id": 190,
-      "name": "Clint Eastwood",
-      "popularity": 7.1,
-      "isAlive": true,
-      "birthYear": 1930,
-      "deathDate": null,
-      "deathAge": null,
-      "profilePath": "/8TwdCfeOZH7ucRlfLZ6wObxa7cO.jpg",
-      "knownFor": [
-        "American Sniper",
-        "Gran Torino",
-        "Million Dollar Baby"
-      ]
-    },
-    {
-      "id": 8892,
-      "name": "Olivia Newton-John",
-      "popularity": 1.3,
       "isAlive": false,
-      "birthYear": 1948,
-      "deathDate": "2022-08-08",
-      "deathAge": 73,
-      "profilePath": "/pPgHm4ToBirjWcuOTrEMxS82stP.jpg",
+      "birthYear": 1934,
+      "deathDate": "2024-09-27",
+      "deathAge": 89,
+      "profilePath": "/i7vcF4KzJTgH6kO0TqURuEEfoU3.jpg",
       "knownFor": [
-        "Grease",
-        "Whisper of the Heart",
-        "Glee"
+        "Harry Potter and the Philosopher's Stone",
+        "Harry Potter and the Chamber of Secrets",
+        "Harry Potter and the Prisoner of Azkaban"
       ]
     }
   ]
