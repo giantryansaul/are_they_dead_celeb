@@ -1,79 +1,79 @@
 {
-  "generatedAt": "2026-12-15T19:24:55.581Z",
+  "generatedAt": "2026-12-16T11:40:33.975Z",
   "celebrities": [
     {
-      "id": 13333,
-      "name": "Vanessa Redgrave",
-      "popularity": 1.8,
-      "isAlive": true,
-      "birthYear": 1937,
-      "deathDate": null,
-      "deathAge": null,
-      "profilePath": "/hBsjc7cW1DA0V6APwe3A7ESH3Lv.jpg",
-      "knownFor": [
-        "Mission: Impossible",
-        "Cars 2",
-        "Atonement"
-      ]
-    },
-    {
-      "id": 21986,
-      "name": "Reba McEntire",
-      "popularity": 1.4,
-      "isAlive": true,
-      "birthYear": 1955,
-      "deathDate": null,
-      "deathAge": null,
-      "profilePath": "/q4T5XDHzVepqQi4NoqI9GKJcD3s.jpg",
-      "knownFor": [
-        "Tremors",
-        "Young Sheldon",
-        "Spies in Disguise"
-      ]
-    },
-    {
-      "id": 8256,
-      "name": "Anne Heche",
-      "popularity": 2.7,
-      "isAlive": false,
-      "birthYear": 1969,
-      "deathDate": "2022-08-11",
-      "deathAge": 53,
-      "profilePath": "/65LVuA01bmKCmr8yqY2Ae3IgeC4.jpg",
-      "knownFor": [
-        "Donnie Brasco",
-        "The Other Guys",
-        "I Know What You Did Last Summer"
-      ]
-    },
-    {
-      "id": 5376,
-      "name": "Jean Smart",
+      "id": 35,
+      "name": "Sally Field",
       "popularity": 3.7,
       "isAlive": true,
-      "birthYear": 1951,
+      "birthYear": 1946,
       "deathDate": null,
       "deathAge": null,
-      "profilePath": "/gOvEAOtrtedfgS7oQvPgHuJV4F8.jpg",
+      "profilePath": "/iMeq1j9Xwvaf6PbTJ0FQz69fpuA.jpg",
       "knownFor": [
-        "The Accountant",
-        "A Simple Favor",
-        "Babylon"
+        "Forrest Gump",
+        "The Amazing Spider-Man",
+        "The Amazing Spider-Man 2"
       ]
     },
     {
-      "id": 10978,
-      "name": "Maggie Smith",
-      "popularity": 3.4,
+      "id": 72450,
+      "name": "Bob Saget",
+      "popularity": 1,
       "isAlive": false,
-      "birthYear": 1934,
-      "deathDate": "2024-09-27",
-      "deathAge": 89,
-      "profilePath": "/i7vcF4KzJTgH6kO0TqURuEEfoU3.jpg",
+      "birthYear": 1956,
+      "deathDate": "2022-01-09",
+      "deathAge": 65,
+      "profilePath": "/yxTuHygLUF8h2927bP3dYDEYwwP.jpg",
       "knownFor": [
-        "Harry Potter and the Philosopher's Stone",
-        "Harry Potter and the Chamber of Secrets",
-        "Harry Potter and the Prisoner of Azkaban"
+        "Madagascar",
+        "How I Met Your Mother",
+        "Law & Order: Special Victims Unit"
+      ]
+    },
+    {
+      "id": 1733,
+      "name": "Nick Nolte",
+      "popularity": 4.2,
+      "isAlive": true,
+      "birthYear": 1941,
+      "deathDate": null,
+      "deathAge": null,
+      "profilePath": "/jpYzFBi6zfn8CHVaXmqgiOTas4V.jpg",
+      "knownFor": [
+        "The Mandalorian",
+        "Tropic Thunder",
+        "Noah"
+      ]
+    },
+    {
+      "id": 12951,
+      "name": "O. J. Simpson",
+      "popularity": 1,
+      "isAlive": false,
+      "birthYear": 1947,
+      "deathDate": "2024-04-10",
+      "deathAge": 76,
+      "profilePath": "/3q6XMf1L5zCApoUsiAMoFS9ADXY.jpg",
+      "knownFor": [
+        "The Naked Gun: From the Files of Police Squad!",
+        "The Naked Gun 2½: The Smell of Fear",
+        "Naked Gun 33⅓: The Final Insult"
+      ]
+    },
+    {
+      "id": 11856,
+      "name": "Daniel Day-Lewis",
+      "popularity": 3.4,
+      "isAlive": true,
+      "birthYear": 1957,
+      "deathDate": null,
+      "deathAge": null,
+      "profilePath": "/3kNA9VcmymoEwT0btQ4bvMYxzcP.jpg",
+      "knownFor": [
+        "There Will Be Blood",
+        "Gangs of New York",
+        "Lincoln"
       ]
     }
   ]
