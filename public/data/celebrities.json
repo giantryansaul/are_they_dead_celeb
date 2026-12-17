@@ -1,60 +1,30 @@
 {
-  "generatedAt": "2026-12-16T11:40:33.975Z",
+  "generatedAt": "2026-12-17T05:38:58.636Z",
   "celebrities": [
     {
-      "id": 35,
-      "name": "Sally Field",
-      "popularity": 3.7,
+      "id": 13637,
+      "name": "Joan Collins",
+      "popularity": 2.2,
       "isAlive": true,
-      "birthYear": 1946,
+      "birthYear": 1933,
       "deathDate": null,
       "deathAge": null,
-      "profilePath": "/iMeq1j9Xwvaf6PbTJ0FQz69fpuA.jpg",
+      "profilePath": "/jmXqOnp2xBDl2EMuU5Rj39uHzUQ.jpg",
       "knownFor": [
-        "Forrest Gump",
-        "The Amazing Spider-Man",
-        "The Amazing Spider-Man 2"
+        "Hawaii Five-0",
+        "Star Trek",
+        "The Nanny"
       ]
     },
     {
-      "id": 72450,
-      "name": "Bob Saget",
-      "popularity": 1,
-      "isAlive": false,
-      "birthYear": 1956,
-      "deathDate": "2022-01-09",
-      "deathAge": 65,
-      "profilePath": "/yxTuHygLUF8h2927bP3dYDEYwwP.jpg",
-      "knownFor": [
-        "Madagascar",
-        "How I Met Your Mother",
-        "Law & Order: Special Victims Unit"
-      ]
-    },
-    {
-      "id": 1733,
-      "name": "Nick Nolte",
-      "popularity": 4.2,
+      "id": 12949,
+      "name": "Priscilla Presley",
+      "popularity": 2.5,
       "isAlive": true,
-      "birthYear": 1941,
+      "birthYear": 1945,
       "deathDate": null,
       "deathAge": null,
-      "profilePath": "/jpYzFBi6zfn8CHVaXmqgiOTas4V.jpg",
-      "knownFor": [
-        "The Mandalorian",
-        "Tropic Thunder",
-        "Noah"
-      ]
-    },
-    {
-      "id": 12951,
-      "name": "O. J. Simpson",
-      "popularity": 1,
-      "isAlive": false,
-      "birthYear": 1947,
-      "deathDate": "2024-04-10",
-      "deathAge": 76,
-      "profilePath": "/3q6XMf1L5zCApoUsiAMoFS9ADXY.jpg",
+      "profilePath": "/AkHLzziAPK1NVI5lfELYt6u0kRP.jpg",
       "knownFor": [
         "The Naked Gun: From the Files of Police Squad!",
         "The Naked Gun 2½: The Smell of Fear",
@@ -62,18 +32,48 @@
       ]
     },
     {
-      "id": 11856,
-      "name": "Daniel Day-Lewis",
-      "popularity": 3.4,
-      "isAlive": true,
+      "id": 75041,
+      "name": "Cameron Boyce",
+      "popularity": 2.8,
+      "isAlive": false,
+      "birthYear": 1999,
+      "deathDate": "2019-07-06",
+      "deathAge": 20,
+      "profilePath": "/dtONrW7kQ9DFyduL0W1YPawkGYs.jpg",
+      "knownFor": [
+        "Grown Ups",
+        "Grown Ups 2",
+        "Eagle Eye"
+      ]
+    },
+    {
+      "id": 147,
+      "name": "Michael Madsen",
+      "popularity": 2.3,
+      "isAlive": false,
       "birthYear": 1957,
+      "deathDate": "2025-07-03",
+      "deathAge": 67,
+      "profilePath": "/fvr2EXEPrVwsF2JlfRp0Olbj4g8.jpg",
+      "knownFor": [
+        "Kill Bill: Vol. 1",
+        "Reservoir Dogs",
+        "The Hateful Eight"
+      ]
+    },
+    {
+      "id": 6352,
+      "name": "Jane Fonda",
+      "popularity": 5.4,
+      "isAlive": true,
+      "birthYear": 1937,
       "deathDate": null,
       "deathAge": null,
-      "profilePath": "/3kNA9VcmymoEwT0btQ4bvMYxzcP.jpg",
+      "profilePath": "/kLYLrpPdvkjsodBjMjY6VYhL91l.jpg",
       "knownFor": [
-        "There Will Be Blood",
-        "Gangs of New York",
-        "Lincoln"
+        "The Simpsons",
+        "The Butler",
+        "Youth"
       ]
     }
   ]
