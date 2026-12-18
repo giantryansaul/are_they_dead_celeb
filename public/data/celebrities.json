@@ -1,79 +1,79 @@
 {
-  "generatedAt": "2026-12-17T05:38:58.636Z",
+  "generatedAt": "2026-12-18T05:03:18.812Z",
   "celebrities": [
     {
-      "id": 13637,
-      "name": "Joan Collins",
-      "popularity": 2.2,
-      "isAlive": true,
-      "birthYear": 1933,
-      "deathDate": null,
-      "deathAge": null,
-      "profilePath": "/jmXqOnp2xBDl2EMuU5Rj39uHzUQ.jpg",
-      "knownFor": [
-        "Hawaii Five-0",
-        "Star Trek",
-        "The Nanny"
-      ]
-    },
-    {
-      "id": 12949,
-      "name": "Priscilla Presley",
-      "popularity": 2.5,
-      "isAlive": true,
-      "birthYear": 1945,
-      "deathDate": null,
-      "deathAge": null,
-      "profilePath": "/AkHLzziAPK1NVI5lfELYt6u0kRP.jpg",
-      "knownFor": [
-        "The Naked Gun: From the Files of Police Squad!",
-        "The Naked Gun 2½: The Smell of Fear",
-        "Naked Gun 33⅓: The Final Insult"
-      ]
-    },
-    {
-      "id": 75041,
-      "name": "Cameron Boyce",
-      "popularity": 2.8,
+      "id": 129101,
+      "name": "Lance Reddick",
+      "popularity": 2.6,
       "isAlive": false,
-      "birthYear": 1999,
-      "deathDate": "2019-07-06",
-      "deathAge": 20,
-      "profilePath": "/dtONrW7kQ9DFyduL0W1YPawkGYs.jpg",
+      "birthYear": 1962,
+      "deathDate": "2023-03-17",
+      "deathAge": 60,
+      "profilePath": "/22mVtEXZbpt0J7S0LhIhdkfRrZV.jpg",
       "knownFor": [
-        "Grown Ups",
-        "Grown Ups 2",
-        "Eagle Eye"
+        "John Wick",
+        "John Wick: Chapter 2",
+        "John Wick: Chapter 3 - Parabellum"
       ]
     },
     {
-      "id": 147,
-      "name": "Michael Madsen",
-      "popularity": 2.3,
-      "isAlive": false,
-      "birthYear": 1957,
-      "deathDate": "2025-07-03",
-      "deathAge": 67,
-      "profilePath": "/fvr2EXEPrVwsF2JlfRp0Olbj4g8.jpg",
-      "knownFor": [
-        "Kill Bill: Vol. 1",
-        "Reservoir Dogs",
-        "The Hateful Eight"
-      ]
-    },
-    {
-      "id": 6352,
-      "name": "Jane Fonda",
-      "popularity": 5.4,
+      "id": 4483,
+      "name": "Dustin Hoffman",
+      "popularity": 3.9,
       "isAlive": true,
       "birthYear": 1937,
       "deathDate": null,
       "deathAge": null,
-      "profilePath": "/kLYLrpPdvkjsodBjMjY6VYhL91l.jpg",
+      "profilePath": "/yFjTzJHE6AFbwQifOlnNDzmiwlq.jpg",
       "knownFor": [
+        "Kung Fu Panda",
         "The Simpsons",
-        "The Butler",
-        "Youth"
+        "Kung Fu Panda 2"
+      ]
+    },
+    {
+      "id": 66776,
+      "name": "Liza Minnelli",
+      "popularity": 1.5,
+      "isAlive": true,
+      "birthYear": 1946,
+      "deathDate": null,
+      "deathAge": null,
+      "profilePath": "/1oGwXBirjCwPOfi2Qib9ZLFCTM4.jpg",
+      "knownFor": [
+        "The King of Comedy",
+        "Arrested Development",
+        "Sex and the City 2"
+      ]
+    },
+    {
+      "id": 15152,
+      "name": "James Earl Jones",
+      "popularity": 2,
+      "isAlive": false,
+      "birthYear": 1931,
+      "deathDate": "2024-09-09",
+      "deathAge": 93,
+      "profilePath": "/sgc8yxYr8ecNn1TXjWXWx3wmUYA.jpg",
+      "knownFor": [
+        "Star Wars",
+        "The Lion King",
+        "The Empire Strikes Back"
+      ]
+    },
+    {
+      "id": 17265,
+      "name": "Hayden Panettiere",
+      "popularity": 6.1,
+      "isAlive": false,
+      "birthYear": 1989,
+      "deathDate": "2026-08-16",
+      "deathAge": 36,
+      "profilePath": "/gwGSfFZFstdXhLD0WkmLn7NXRDm.jpg",
+      "knownFor": [
+        "A Bug's Life",
+        "Malcolm in the Middle",
+        "Law & Order: Special Victims Unit"
       ]
     }
   ]
