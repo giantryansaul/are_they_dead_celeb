@@ -1,79 +1,79 @@
 {
-  "generatedAt": "2026-12-18T05:03:18.812Z",
+  "generatedAt": "2026-12-19T04:55:48.135Z",
   "celebrities": [
     {
-      "id": 129101,
-      "name": "Lance Reddick",
-      "popularity": 2.6,
-      "isAlive": false,
-      "birthYear": 1962,
-      "deathDate": "2023-03-17",
-      "deathAge": 60,
-      "profilePath": "/22mVtEXZbpt0J7S0LhIhdkfRrZV.jpg",
-      "knownFor": [
-        "John Wick",
-        "John Wick: Chapter 2",
-        "John Wick: Chapter 3 - Parabellum"
-      ]
-    },
-    {
-      "id": 4483,
-      "name": "Dustin Hoffman",
-      "popularity": 3.9,
+      "id": 11160,
+      "name": "Danny Trejo",
+      "popularity": 3,
       "isAlive": true,
-      "birthYear": 1937,
+      "birthYear": 1944,
       "deathDate": null,
       "deathAge": null,
-      "profilePath": "/yFjTzJHE6AFbwQifOlnNDzmiwlq.jpg",
+      "profilePath": "/7JrUkRGBscZ1Hy5JinaaXjjzSCF.jpg",
       "knownFor": [
-        "Kung Fu Panda",
-        "The Simpsons",
-        "Kung Fu Panda 2"
+        "Breaking Bad",
+        "The Flash",
+        "Rick and Morty"
       ]
     },
     {
-      "id": 66776,
-      "name": "Liza Minnelli",
-      "popularity": 1.5,
+      "id": 1580,
+      "name": "Daveigh Chase",
+      "popularity": 1.9,
+      "isAlive": false,
+      "birthYear": 1990,
+      "deathDate": "2026-06-16",
+      "deathAge": 35,
+      "profilePath": "/3PVQPEc6nXNX2eoW2UbsfVikc7H.jpg",
+      "knownFor": [
+        "Donnie Darko",
+        "Lilo & Stitch",
+        "The Ring"
+      ]
+    },
+    {
+      "id": 1796,
+      "name": "Kirstie Alley",
+      "popularity": 2.5,
+      "isAlive": false,
+      "birthYear": 1951,
+      "deathDate": "2022-12-05",
+      "deathAge": 71,
+      "profilePath": "/9XZOeQtmvHdBkuMrlxO5PHPZwJo.jpg",
+      "knownFor": [
+        "Look Who's Talking",
+        "Star Trek II: The Wrath of Khan",
+        "Scream Queens"
+      ]
+    },
+    {
+      "id": 1032,
+      "name": "Martin Scorsese",
+      "popularity": 3.7,
       "isAlive": true,
-      "birthYear": 1946,
+      "birthYear": 1942,
       "deathDate": null,
       "deathAge": null,
-      "profilePath": "/1oGwXBirjCwPOfi2Qib9ZLFCTM4.jpg",
+      "profilePath": "/g3DjfKsgZQWZiw30I20hZVk1oMX.jpg",
       "knownFor": [
-        "The King of Comedy",
-        "Arrested Development",
-        "Sex and the City 2"
+        "The Wolf of Wall Street",
+        "Shutter Island",
+        "The Departed"
       ]
     },
     {
-      "id": 15152,
-      "name": "James Earl Jones",
-      "popularity": 2,
-      "isAlive": false,
-      "birthYear": 1931,
-      "deathDate": "2024-09-09",
-      "deathAge": 93,
-      "profilePath": "/sgc8yxYr8ecNn1TXjWXWx3wmUYA.jpg",
+      "id": 69669,
+      "name": "Neil Diamond",
+      "popularity": 0.9,
+      "isAlive": true,
+      "birthYear": 1941,
+      "deathDate": null,
+      "deathAge": null,
+      "profilePath": "/acb9GQPrp21CGlXkodYdde6KTLU.jpg",
       "knownFor": [
-        "Star Wars",
-        "The Lion King",
-        "The Empire Strikes Back"
-      ]
-    },
-    {
-      "id": 17265,
-      "name": "Hayden Panettiere",
-      "popularity": 6.1,
-      "isAlive": false,
-      "birthYear": 1989,
-      "deathDate": "2026-08-16",
-      "deathAge": 36,
-      "profilePath": "/gwGSfFZFstdXhLD0WkmLn7NXRDm.jpg",
-      "knownFor": [
-        "A Bug's Life",
-        "Malcolm in the Middle",
-        "Law & Order: Special Victims Unit"
+        "Saving Silverman",
+        "Saturday Night Live",
+        "The Tonight Show Starring Jimmy Fallon"
       ]
     }
   ]
