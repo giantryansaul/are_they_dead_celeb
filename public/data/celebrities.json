@@ -1,79 +1,79 @@
 {
-  "generatedAt": "2026-12-19T04:55:48.135Z",
+  "generatedAt": "2026-12-20T04:48:25.161Z",
   "celebrities": [
     {
-      "id": 11160,
-      "name": "Danny Trejo",
-      "popularity": 3,
-      "isAlive": true,
-      "birthYear": 1944,
-      "deathDate": null,
-      "deathAge": null,
-      "profilePath": "/7JrUkRGBscZ1Hy5JinaaXjjzSCF.jpg",
-      "knownFor": [
-        "Breaking Bad",
-        "The Flash",
-        "Rick and Morty"
-      ]
-    },
-    {
-      "id": 1580,
-      "name": "Daveigh Chase",
-      "popularity": 1.9,
+      "id": 3026,
+      "name": "Rob Reiner",
+      "popularity": 2.6,
       "isAlive": false,
-      "birthYear": 1990,
-      "deathDate": "2026-06-16",
-      "deathAge": 35,
-      "profilePath": "/3PVQPEc6nXNX2eoW2UbsfVikc7H.jpg",
-      "knownFor": [
-        "Donnie Darko",
-        "Lilo & Stitch",
-        "The Ring"
-      ]
-    },
-    {
-      "id": 1796,
-      "name": "Kirstie Alley",
-      "popularity": 2.5,
-      "isAlive": false,
-      "birthYear": 1951,
-      "deathDate": "2022-12-05",
-      "deathAge": 71,
-      "profilePath": "/9XZOeQtmvHdBkuMrlxO5PHPZwJo.jpg",
-      "knownFor": [
-        "Look Who's Talking",
-        "Star Trek II: The Wrath of Khan",
-        "Scream Queens"
-      ]
-    },
-    {
-      "id": 1032,
-      "name": "Martin Scorsese",
-      "popularity": 3.7,
-      "isAlive": true,
-      "birthYear": 1942,
-      "deathDate": null,
-      "deathAge": null,
-      "profilePath": "/g3DjfKsgZQWZiw30I20hZVk1oMX.jpg",
+      "birthYear": 1947,
+      "deathDate": "2025-12-14",
+      "deathAge": 78,
+      "profilePath": "/2nxxxj3aIU35eCOUEFBD0ireEhZ.jpg",
       "knownFor": [
         "The Wolf of Wall Street",
-        "Shutter Island",
-        "The Departed"
+        "Good Will Hunting",
+        "The Simpsons"
       ]
     },
     {
-      "id": 69669,
-      "name": "Neil Diamond",
-      "popularity": 0.9,
+      "id": 12074,
+      "name": "John Lithgow",
+      "popularity": 4.5,
+      "isAlive": true,
+      "birthYear": 1945,
+      "deathDate": null,
+      "deathAge": null,
+      "profilePath": "/ajfuBSm1HuVqFJlbTmAlza62Xxr.jpg",
+      "knownFor": [
+        "Interstellar",
+        "Shrek",
+        "Rise of the Planet of the Apes"
+      ]
+    },
+    {
+      "id": 11514,
+      "name": "Catherine O'Hara",
+      "popularity": 5.9,
+      "isAlive": false,
+      "birthYear": 1954,
+      "deathDate": "2026-01-30",
+      "deathAge": 71,
+      "profilePath": "/gI2RyymLJ9ZrhEyJSD5EqSvFpCX.jpg",
+      "knownFor": [
+        "Home Alone",
+        "Home Alone 2: Lost in New York",
+        "The Nightmare Before Christmas"
+      ]
+    },
+    {
+      "id": 7487,
+      "name": "David Bowie",
+      "popularity": 3.3,
+      "isAlive": false,
+      "birthYear": 1947,
+      "deathDate": "2016-01-10",
+      "deathAge": 69,
+      "profilePath": "/8NHhlyuj9CJq7Q5gSCo9rQ6pbf3.jpg",
+      "knownFor": [
+        "The Prestige",
+        "Zoolander",
+        "SpongeBob SquarePants"
+      ]
+    },
+    {
+      "id": 1487,
+      "name": "Bob Dylan",
+      "popularity": 1,
       "isAlive": true,
       "birthYear": 1941,
       "deathDate": null,
       "deathAge": null,
-      "profilePath": "/acb9GQPrp21CGlXkodYdde6KTLU.jpg",
+      "profilePath": "/pMGkRge9jE0TRgENbUYt3N5qDPl.jpg",
       "knownFor": [
-        "Saving Silverman",
-        "Saturday Night Live",
-        "The Tonight Show Starring Jimmy Fallon"
+        "A Complete Unknown",
+        "Wonder Boys",
+        "Saturday Night Live"
       ]
     }
   ]
