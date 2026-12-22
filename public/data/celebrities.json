@@ -1,79 +1,79 @@
 {
-  "generatedAt": "2026-12-21T05:17:52.744Z",
+  "generatedAt": "2026-12-22T06:33:09.469Z",
   "celebrities": [
     {
-      "id": 16475,
-      "name": "Burt Reynolds",
-      "popularity": 2.5,
-      "isAlive": false,
-      "birthYear": 1936,
-      "deathDate": "2018-09-06",
-      "deathAge": 82,
-      "profilePath": "/5FNuc4f1OR9EF9QcrcnFIr3zZQr.jpg",
-      "knownFor": [
-        "The Longest Yard",
-        "Boogie Nights",
-        "The X-Files"
-      ]
-    },
-    {
-      "id": 31,
-      "name": "Tom Hanks",
-      "popularity": 10.2,
+      "id": 12836,
+      "name": "Ted Danson",
+      "popularity": 1.8,
       "isAlive": true,
-      "birthYear": 1956,
+      "birthYear": 1947,
       "deathDate": null,
       "deathAge": null,
-      "profilePath": "/oFvZoKI6lvU03n4YoNGAll9rkas.jpg",
+      "profilePath": "/2QUEYVhrKbOkRKeFEUnc5sJby6a.jpg",
       "knownFor": [
-        "Forrest Gump",
-        "Toy Story",
-        "The Green Mile"
+        "Saving Private Ryan",
+        "Ted",
+        "The Simpsons"
       ]
     },
     {
-      "id": 58115,
-      "name": "Eric Dane",
-      "popularity": 3.1,
+      "id": 133858,
+      "name": "Kenny Rogers",
+      "popularity": 0.9,
       "isAlive": false,
-      "birthYear": 1972,
-      "deathDate": "2026-02-19",
-      "deathAge": 53,
-      "profilePath": "/cfDkMvxAdSjOdBZbd00sks4gg8z.jpg",
+      "birthYear": 1938,
+      "deathDate": "2020-03-20",
+      "deathAge": 81,
+      "profilePath": "/mv7wG2gEhsiEogfnA89127I6FMW.jpg",
       "knownFor": [
-        "Euphoria",
-        "Grey's Anatomy",
-        "X-Men: The Last Stand"
+        "How I Met Your Mother",
+        "Dr. Quinn, Medicine Woman",
+        "The Muppet Show"
       ]
     },
     {
-      "id": 10409,
-      "name": "Shelley Duvall",
-      "popularity": 2,
-      "isAlive": false,
+      "id": 14837,
+      "name": "Carol Burnett",
+      "popularity": 1.7,
+      "isAlive": true,
+      "birthYear": 1933,
+      "deathDate": null,
+      "deathAge": null,
+      "profilePath": "/cxIvKChBGjmjsaLLX8CGivPRhZi.jpg",
+      "knownFor": [
+        "Toy Story 4",
+        "Better Call Saul",
+        "Law & Order: Special Victims Unit"
+      ]
+    },
+    {
+      "id": 25129,
+      "name": "Don Johnson",
+      "popularity": 2.8,
+      "isAlive": true,
       "birthYear": 1949,
-      "deathDate": "2024-07-11",
-      "deathAge": 75,
-      "profilePath": "/zwscEWl7QLiOsfsvzGXFjAQCVp3.jpg",
+      "deathDate": null,
+      "deathAge": null,
+      "profilePath": "/6s6oav541p7xspCG6PvXut7knkP.jpg",
       "knownFor": [
-        "The Shining",
-        "Annie Hall",
-        "Frankenweenie"
+        "Django Unchained",
+        "Knives Out",
+        "The Other Woman"
       ]
     },
     {
-      "id": 14911,
-      "name": "Penny Marshall",
-      "popularity": 0.8,
-      "isAlive": false,
-      "birthYear": 1943,
-      "deathDate": "2018-12-17",
-      "deathAge": 75,
-      "profilePath": "/vzRgjy7Lsc6edyJ21Ab4QbF2CUT.jpg",
+      "id": 2176,
+      "name": "Tommy Lee Jones",
+      "popularity": 3.5,
+      "isAlive": true,
+      "birthYear": 1946,
+      "deathDate": null,
+      "deathAge": null,
+      "profilePath": "/mCiZNRAzbnPojJEZwVZWLw9kzxR.jpg",
       "knownFor": [
-        "The Simpsons",
-        "Big",
-        "Bones"
+        "Captain America: The First Avenger",
+        "Men in Black",
+        "No Country for Old Men"
       ]
     }
   ]
