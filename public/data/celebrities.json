@@ -1,79 +1,79 @@
 {
-  "generatedAt": "2026-12-22T06:33:09.469Z",
+  "generatedAt": "2026-12-23T05:49:31.094Z",
   "celebrities": [
     {
-      "id": 12836,
-      "name": "Ted Danson",
-      "popularity": 1.8,
-      "isAlive": true,
-      "birthYear": 1947,
-      "deathDate": null,
-      "deathAge": null,
-      "profilePath": "/2QUEYVhrKbOkRKeFEUnc5sJby6a.jpg",
-      "knownFor": [
-        "Saving Private Ryan",
-        "Ted",
-        "The Simpsons"
-      ]
-    },
-    {
-      "id": 133858,
-      "name": "Kenny Rogers",
-      "popularity": 0.9,
+      "id": 1218598,
+      "name": "Lisa Marie Presley",
+      "popularity": 0.7,
       "isAlive": false,
+      "birthYear": 1968,
+      "deathDate": "2023-01-12",
+      "deathAge": 54,
+      "profilePath": "/vW2W1WwSUwB0uFRSgCA0DfYyRJ7.jpg",
+      "knownFor": [
+        "Leaving Neverland",
+        "Jimmy Kimmel Live!",
+        "The Ellen DeGeneres Show"
+      ]
+    },
+    {
+      "id": 77260,
+      "name": "Paul Anka",
+      "popularity": 1.1,
+      "isAlive": true,
+      "birthYear": 1941,
+      "deathDate": null,
+      "deathAge": null,
+      "profilePath": "/8Qx0tMaYEPAWkUOwOnsnm4lZad5.jpg",
+      "knownFor": [
+        "The Simpsons",
+        "That '70s Show",
+        "Gilmore Girls"
+      ]
+    },
+    {
+      "id": 20402,
+      "name": "Julian McMahon",
+      "popularity": 3,
+      "isAlive": false,
+      "birthYear": 1968,
+      "deathDate": "2025-07-02",
+      "deathAge": 56,
+      "profilePath": "/PirhJFimrT5iK0qru4SzlwLW4G.jpg",
+      "knownFor": [
+        "Fantastic Four",
+        "Fantastic Four: Rise of the Silver Surfer",
+        "RED"
+      ]
+    },
+    {
+      "id": 1062,
+      "name": "Christopher Lloyd",
+      "popularity": 3.3,
+      "isAlive": true,
       "birthYear": 1938,
-      "deathDate": "2020-03-20",
-      "deathAge": 81,
-      "profilePath": "/mv7wG2gEhsiEogfnA89127I6FMW.jpg",
+      "deathDate": null,
+      "deathAge": null,
+      "profilePath": "/nxVjpyb3UrfbPZnEyDNlQVlFAs5.jpg",
       "knownFor": [
-        "How I Met Your Mother",
-        "Dr. Quinn, Medicine Woman",
-        "The Muppet Show"
+        "Back to the Future",
+        "Back to the Future Part II",
+        "The Big Bang Theory"
       ]
     },
     {
-      "id": 14837,
-      "name": "Carol Burnett",
-      "popularity": 1.7,
-      "isAlive": true,
-      "birthYear": 1933,
-      "deathDate": null,
-      "deathAge": null,
-      "profilePath": "/cxIvKChBGjmjsaLLX8CGivPRhZi.jpg",
+      "id": 176027,
+      "name": "Gloria Steinem",
+      "popularity": 0.8,
+      "isAlive": false,
+      "birthYear": 1934,
+      "deathDate": "2026-09-02",
+      "deathAge": 92,
+      "profilePath": "/7MjgrZjTlG9V4kwdzV2igvoImAr.jpg",
       "knownFor": [
-        "Toy Story 4",
-        "Better Call Saul",
-        "Law & Order: Special Victims Unit"
-      ]
-    },
-    {
-      "id": 25129,
-      "name": "Don Johnson",
-      "popularity": 2.8,
-      "isAlive": true,
-      "birthYear": 1949,
-      "deathDate": null,
-      "deathAge": null,
-      "profilePath": "/6s6oav541p7xspCG6PvXut7knkP.jpg",
-      "knownFor": [
-        "Django Unchained",
-        "Knives Out",
-        "The Other Woman"
-      ]
-    },
-    {
-      "id": 2176,
-      "name": "Tommy Lee Jones",
-      "popularity": 3.5,
-      "isAlive": true,
-      "birthYear": 1946,
-      "deathDate": null,
-      "deathAge": null,
-      "profilePath": "/mCiZNRAzbnPojJEZwVZWLw9kzxR.jpg",
-      "knownFor": [
-        "Captain America: The First Avenger",
-        "Men in Black",
-        "No Country for Old Men"
+        "The L Word",
+        "The First Wives Club",
+        "My Best Friend's Girl"
       ]
     }
   ]
