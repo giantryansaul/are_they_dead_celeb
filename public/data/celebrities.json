@@ -1,79 +1,79 @@
 {
-  "generatedAt": "2026-12-23T05:49:31.094Z",
+  "generatedAt": "2026-12-24T05:53:30.841Z",
   "celebrities": [
     {
-      "id": 1218598,
-      "name": "Lisa Marie Presley",
+      "id": 1229925,
+      "name": "La Toya Jackson",
       "popularity": 0.7,
-      "isAlive": false,
-      "birthYear": 1968,
-      "deathDate": "2023-01-12",
-      "deathAge": 54,
-      "profilePath": "/vW2W1WwSUwB0uFRSgCA0DfYyRJ7.jpg",
-      "knownFor": [
-        "Leaving Neverland",
-        "Jimmy Kimmel Live!",
-        "The Ellen DeGeneres Show"
-      ]
-    },
-    {
-      "id": 77260,
-      "name": "Paul Anka",
-      "popularity": 1.1,
       "isAlive": true,
-      "birthYear": 1941,
+      "birthYear": 1956,
       "deathDate": null,
       "deathAge": null,
-      "profilePath": "/8Qx0tMaYEPAWkUOwOnsnm4lZad5.jpg",
+      "profilePath": "/qU4iatar3wk8xRHhHQBe0u68u4q.jpg",
       "knownFor": [
-        "The Simpsons",
-        "That '70s Show",
-        "Gilmore Girls"
+        "Michael",
+        "The Greatest Night in Pop",
+        "RuPaul's Drag Race"
       ]
     },
     {
-      "id": 20402,
-      "name": "Julian McMahon",
-      "popularity": 3,
-      "isAlive": false,
-      "birthYear": 1968,
-      "deathDate": "2025-07-02",
-      "deathAge": 56,
-      "profilePath": "/PirhJFimrT5iK0qru4SzlwLW4G.jpg",
-      "knownFor": [
-        "Fantastic Four",
-        "Fantastic Four: Rise of the Silver Surfer",
-        "RED"
-      ]
-    },
-    {
-      "id": 1062,
-      "name": "Christopher Lloyd",
-      "popularity": 3.3,
+      "id": 521,
+      "name": "Michael J. Fox",
+      "popularity": 3.1,
       "isAlive": true,
-      "birthYear": 1938,
+      "birthYear": 1961,
       "deathDate": null,
       "deathAge": null,
-      "profilePath": "/nxVjpyb3UrfbPZnEyDNlQVlFAs5.jpg",
+      "profilePath": "/2JB4FMgQmnhbBlQ4SxWFN9EIVDi.jpg",
       "knownFor": [
         "Back to the Future",
         "Back to the Future Part II",
-        "The Big Bang Theory"
+        "Back to the Future Part III"
       ]
     },
     {
-      "id": 176027,
-      "name": "Gloria Steinem",
-      "popularity": 0.8,
+      "id": 81487,
+      "name": "George Michael",
+      "popularity": 1.2,
       "isAlive": false,
-      "birthYear": 1934,
-      "deathDate": "2026-09-02",
-      "deathAge": 92,
-      "profilePath": "/7MjgrZjTlG9V4kwdzV2igvoImAr.jpg",
+      "birthYear": 1963,
+      "deathDate": "2016-12-25",
+      "deathAge": 53,
+      "profilePath": "/97ZAoQtREhnQJ7VM5013SAAhOXu.jpg",
       "knownFor": [
-        "The L Word",
-        "The First Wives Club",
-        "My Best Friend's Girl"
+        "Last Christmas",
+        "American Idol",
+        "The View"
+      ]
+    },
+    {
+      "id": 81390,
+      "name": "Aaron Carter",
+      "popularity": 0.6,
+      "isAlive": false,
+      "birthYear": 1987,
+      "deathDate": "2022-11-05",
+      "deathAge": 34,
+      "profilePath": "/sOjJvdhWRWo5lFo0Sewhw2vTN38.jpg",
+      "knownFor": [
+        "Sabrina, the Teenage Witch",
+        "Lizzie McGuire",
+        "Fat Albert"
+      ]
+    },
+    {
+      "id": 783,
+      "name": "Jonathan Banks",
+      "popularity": 4.1,
+      "isAlive": true,
+      "birthYear": 1947,
+      "deathDate": null,
+      "deathAge": null,
+      "profilePath": "/bswk26L13PvY4iMTwUTAsepXCLv.jpg",
+      "knownFor": [
+        "Breaking Bad",
+        "Incredibles 2",
+        "Gremlins"
       ]
     }
   ]
