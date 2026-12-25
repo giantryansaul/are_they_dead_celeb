@@ -1,79 +1,79 @@
 {
-  "generatedAt": "2026-12-24T05:53:30.841Z",
+  "generatedAt": "2026-12-25T05:45:00.041Z",
   "celebrities": [
     {
-      "id": 1229925,
-      "name": "La Toya Jackson",
-      "popularity": 0.7,
+      "id": 5129,
+      "name": "Paul Reubens",
+      "popularity": 2,
+      "isAlive": false,
+      "birthYear": 1952,
+      "deathDate": "2023-07-30",
+      "deathAge": 70,
+      "profilePath": "/ybp9v90mrHtYVQkgHcf5lSAkt76.jpg",
+      "knownFor": [
+        "The Nightmare Before Christmas",
+        "Batman Returns",
+        "Matilda"
+      ]
+    },
+    {
+      "id": 23185,
+      "name": "Brian Wilson",
+      "popularity": 0.5,
+      "isAlive": false,
+      "birthYear": 1942,
+      "deathDate": "2025-06-11",
+      "deathAge": 82,
+      "profilePath": "/9H8jg2qqSFYcpOqXRVZ7jf6rKUX.jpg",
+      "knownFor": [
+        "Full House",
+        "Love & Mercy",
+        "Saturday Night Live"
+      ]
+    },
+    {
+      "id": 380,
+      "name": "Robert De Niro",
+      "popularity": 7.6,
       "isAlive": true,
+      "birthYear": 1943,
+      "deathDate": null,
+      "deathAge": null,
+      "profilePath": "/cT8htcckIuyI1Lqwt1CvD02ynTh.jpg",
+      "knownFor": [
+        "Joker",
+        "GoodFellas",
+        "The Godfather Part II"
+      ]
+    },
+    {
+      "id": 23882,
+      "name": "Amy Madigan",
+      "popularity": 2.7,
+      "isAlive": true,
+      "birthYear": 1950,
+      "deathDate": null,
+      "deathAge": null,
+      "profilePath": "/xgtQOuPAmQZXWUO2PXetNpXm08A.jpg",
+      "knownFor": [
+        "Grey's Anatomy",
+        "Weapons",
+        "Gone Baby Gone"
+      ]
+    },
+    {
+      "id": 1223677,
+      "name": "Anthony Bourdain",
+      "popularity": 0.5,
+      "isAlive": false,
       "birthYear": 1956,
-      "deathDate": null,
-      "deathAge": null,
-      "profilePath": "/qU4iatar3wk8xRHhHQBe0u68u4q.jpg",
+      "deathDate": "2018-06-08",
+      "deathAge": 61,
+      "profilePath": "/436fCoWkAuNxMeVJU1UBktwpK6O.jpg",
       "knownFor": [
-        "Michael",
-        "The Greatest Night in Pop",
-        "RuPaul's Drag Race"
-      ]
-    },
-    {
-      "id": 521,
-      "name": "Michael J. Fox",
-      "popularity": 3.1,
-      "isAlive": true,
-      "birthYear": 1961,
-      "deathDate": null,
-      "deathAge": null,
-      "profilePath": "/2JB4FMgQmnhbBlQ4SxWFN9EIVDi.jpg",
-      "knownFor": [
-        "Back to the Future",
-        "Back to the Future Part II",
-        "Back to the Future Part III"
-      ]
-    },
-    {
-      "id": 81487,
-      "name": "George Michael",
-      "popularity": 1.2,
-      "isAlive": false,
-      "birthYear": 1963,
-      "deathDate": "2016-12-25",
-      "deathAge": 53,
-      "profilePath": "/97ZAoQtREhnQJ7VM5013SAAhOXu.jpg",
-      "knownFor": [
-        "Last Christmas",
-        "American Idol",
-        "The View"
-      ]
-    },
-    {
-      "id": 81390,
-      "name": "Aaron Carter",
-      "popularity": 0.6,
-      "isAlive": false,
-      "birthYear": 1987,
-      "deathDate": "2022-11-05",
-      "deathAge": 34,
-      "profilePath": "/sOjJvdhWRWo5lFo0Sewhw2vTN38.jpg",
-      "knownFor": [
-        "Sabrina, the Teenage Witch",
-        "Lizzie McGuire",
-        "Fat Albert"
-      ]
-    },
-    {
-      "id": 783,
-      "name": "Jonathan Banks",
-      "popularity": 4.1,
-      "isAlive": true,
-      "birthYear": 1947,
-      "deathDate": null,
-      "deathAge": null,
-      "profilePath": "/bswk26L13PvY4iMTwUTAsepXCLv.jpg",
-      "knownFor": [
-        "Breaking Bad",
-        "Incredibles 2",
-        "Gremlins"
+        "Ratatouille",
+        "The Simpsons",
+        "The Big Short"
       ]
     }
   ]
