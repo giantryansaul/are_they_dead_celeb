@@ -1,79 +1,79 @@
 {
-  "generatedAt": "2026-12-25T05:45:00.041Z",
+  "generatedAt": "2026-12-26T05:39:32.896Z",
   "celebrities": [
     {
-      "id": 5129,
-      "name": "Paul Reubens",
-      "popularity": 2,
-      "isAlive": false,
-      "birthYear": 1952,
-      "deathDate": "2023-07-30",
-      "deathAge": 70,
-      "profilePath": "/ybp9v90mrHtYVQkgHcf5lSAkt76.jpg",
+      "id": 1037,
+      "name": "Harvey Keitel",
+      "popularity": 3.2,
+      "isAlive": true,
+      "birthYear": 1939,
+      "deathDate": null,
+      "deathAge": null,
+      "profilePath": "/7P30hza1neYWW3r7rSQOC736K2Z.jpg",
       "knownFor": [
-        "The Nightmare Before Christmas",
-        "Batman Returns",
-        "Matilda"
+        "Pulp Fiction",
+        "Inglourious Basterds",
+        "The Grand Budapest Hotel"
       ]
     },
     {
-      "id": 23185,
-      "name": "Brian Wilson",
-      "popularity": 0.5,
+      "id": 6861,
+      "name": "Andre Braugher",
+      "popularity": 2.1,
       "isAlive": false,
-      "birthYear": 1942,
-      "deathDate": "2025-06-11",
-      "deathAge": 82,
-      "profilePath": "/9H8jg2qqSFYcpOqXRVZ7jf6rKUX.jpg",
+      "birthYear": 1962,
+      "deathDate": "2023-12-11",
+      "deathAge": 61,
+      "profilePath": "/zdemT9c1U4Muxf7hi0iFq2zHNLd.jpg",
       "knownFor": [
-        "Full House",
-        "Love & Mercy",
-        "Saturday Night Live"
+        "Fantastic Four: Rise of the Silver Surfer",
+        "House",
+        "The Mist"
       ]
     },
     {
-      "id": 380,
-      "name": "Robert De Niro",
-      "popularity": 7.6,
+      "id": 514,
+      "name": "Jack Nicholson",
+      "popularity": 4.3,
+      "isAlive": true,
+      "birthYear": 1937,
+      "deathDate": null,
+      "deathAge": null,
+      "profilePath": "/6h12pZsgj3WWjMtykUgfLkLEBWz.jpg",
+      "knownFor": [
+        "The Shining",
+        "The Departed",
+        "One Flew Over the Cuckoo's Nest"
+      ]
+    },
+    {
+      "id": 54812,
+      "name": "Chevy Chase",
+      "popularity": 5.2,
       "isAlive": true,
       "birthYear": 1943,
       "deathDate": null,
       "deathAge": null,
-      "profilePath": "/cT8htcckIuyI1Lqwt1CvD02ynTh.jpg",
+      "profilePath": "/A1X2BvR8vEXvwXdJa5uYAYVCO2k.jpg",
       "knownFor": [
-        "Joker",
-        "GoodFellas",
-        "The Godfather Part II"
+        "Family Guy",
+        "Vacation",
+        "Last Action Hero"
       ]
     },
     {
-      "id": 23882,
-      "name": "Amy Madigan",
-      "popularity": 2.7,
+      "id": 10127,
+      "name": "Jon Voight",
+      "popularity": 3.6,
       "isAlive": true,
-      "birthYear": 1950,
+      "birthYear": 1938,
       "deathDate": null,
       "deathAge": null,
-      "profilePath": "/xgtQOuPAmQZXWUO2PXetNpXm08A.jpg",
+      "profilePath": "/oxLsItDwLddXu8YYJCfkddYNejL.jpg",
       "knownFor": [
-        "Grey's Anatomy",
-        "Weapons",
-        "Gone Baby Gone"
-      ]
-    },
-    {
-      "id": 1223677,
-      "name": "Anthony Bourdain",
-      "popularity": 0.5,
-      "isAlive": false,
-      "birthYear": 1956,
-      "deathDate": "2018-06-08",
-      "deathAge": 61,
-      "profilePath": "/436fCoWkAuNxMeVJU1UBktwpK6O.jpg",
-      "knownFor": [
-        "Ratatouille",
-        "The Simpsons",
-        "The Big Short"
+        "Fantastic Beasts and Where to Find Them",
+        "Transformers",
+        "Mission: Impossible"
       ]
     }
   ]
