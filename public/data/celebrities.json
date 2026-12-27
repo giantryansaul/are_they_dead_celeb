@@ -1,79 +1,79 @@
 {
-  "generatedAt": "2026-12-26T05:39:32.896Z",
+  "generatedAt": "2026-12-27T05:29:50.845Z",
   "celebrities": [
     {
-      "id": 1037,
-      "name": "Harvey Keitel",
-      "popularity": 3.2,
+      "id": 1160,
+      "name": "Michelle Pfeiffer",
+      "popularity": 4.5,
       "isAlive": true,
-      "birthYear": 1939,
+      "birthYear": 1958,
       "deathDate": null,
       "deathAge": null,
-      "profilePath": "/7P30hza1neYWW3r7rSQOC736K2Z.jpg",
+      "profilePath": "/8qwNMFzmM3BxGKIj1iIqiHHBpx3.jpg",
       "knownFor": [
-        "Pulp Fiction",
-        "Inglourious Basterds",
-        "The Grand Budapest Hotel"
+        "Avengers: Endgame",
+        "Ant-Man and the Wasp",
+        "Scarface"
       ]
     },
     {
-      "id": 6861,
-      "name": "Andre Braugher",
-      "popularity": 2.1,
+      "id": 16483,
+      "name": "Sylvester Stallone",
+      "popularity": 11.5,
+      "isAlive": true,
+      "birthYear": 1946,
+      "deathDate": null,
+      "deathAge": null,
+      "profilePath": "/Aprx4oBGwdTPHqlfcYbjWlCK3aI.jpg",
+      "knownFor": [
+        "Guardians of the Galaxy Vol. 2",
+        "Men in Black",
+        "The Suicide Squad"
+      ]
+    },
+    {
+      "id": 14408,
+      "name": "Matthew Perry",
+      "popularity": 3,
       "isAlive": false,
-      "birthYear": 1962,
-      "deathDate": "2023-12-11",
-      "deathAge": 61,
-      "profilePath": "/zdemT9c1U4Muxf7hi0iFq2zHNLd.jpg",
+      "birthYear": 1969,
+      "deathDate": "2023-10-28",
+      "deathAge": 54,
+      "profilePath": "/ecDzkLWPV1z0x31I1GTjNmLxAHk.jpg",
       "knownFor": [
-        "Fantastic Four: Rise of the Silver Surfer",
-        "House",
-        "The Mist"
+        "The Simpsons",
+        "Friends",
+        "17 Again"
       ]
     },
     {
-      "id": 514,
-      "name": "Jack Nicholson",
-      "popularity": 4.3,
-      "isAlive": true,
-      "birthYear": 1937,
-      "deathDate": null,
-      "deathAge": null,
-      "profilePath": "/6h12pZsgj3WWjMtykUgfLkLEBWz.jpg",
+      "id": 21462,
+      "name": "Raquel Welch",
+      "popularity": 2.4,
+      "isAlive": false,
+      "birthYear": 1940,
+      "deathDate": "2023-02-15",
+      "deathAge": 82,
+      "profilePath": "/UfsFJdj8vi9kHcY3HAzBS0zVKp.jpg",
       "knownFor": [
-        "The Shining",
-        "The Departed",
-        "One Flew Over the Cuckoo's Nest"
+        "Legally Blonde",
+        "Naked Gun 33⅓: The Final Insult",
+        "Seinfeld"
       ]
     },
     {
-      "id": 54812,
-      "name": "Chevy Chase",
-      "popularity": 5.2,
+      "id": 13604,
+      "name": "Iggy Pop",
+      "popularity": 1.9,
       "isAlive": true,
-      "birthYear": 1943,
+      "birthYear": 1947,
       "deathDate": null,
       "deathAge": null,
-      "profilePath": "/A1X2BvR8vEXvwXdJa5uYAYVCO2k.jpg",
+      "profilePath": "/kZwFoGujhS3D39R1uyuyNbgSPr0.jpg",
       "knownFor": [
-        "Family Guy",
-        "Vacation",
-        "Last Action Hero"
-      ]
-    },
-    {
-      "id": 10127,
-      "name": "Jon Voight",
-      "popularity": 3.6,
-      "isAlive": true,
-      "birthYear": 1938,
-      "deathDate": null,
-      "deathAge": null,
-      "profilePath": "/oxLsItDwLddXu8YYJCfkddYNejL.jpg",
-      "knownFor": [
-        "Fantastic Beasts and Where to Find Them",
-        "Transformers",
-        "Mission: Impossible"
+        "The Dead Don't Die",
+        "American Dad!",
+        "Dead Man"
       ]
     }
   ]
