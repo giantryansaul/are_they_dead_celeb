@@ -1,79 +1,79 @@
 {
-  "generatedAt": "2026-12-27T05:29:50.845Z",
+  "generatedAt": "2026-12-28T05:59:28.437Z",
   "celebrities": [
     {
-      "id": 1160,
-      "name": "Michelle Pfeiffer",
-      "popularity": 4.5,
+      "id": 67773,
+      "name": "Steve Martin",
+      "popularity": 4.1,
       "isAlive": true,
-      "birthYear": 1958,
+      "birthYear": 1945,
       "deathDate": null,
       "deathAge": null,
-      "profilePath": "/8qwNMFzmM3BxGKIj1iIqiHHBpx3.jpg",
-      "knownFor": [
-        "Avengers: Endgame",
-        "Ant-Man and the Wasp",
-        "Scarface"
-      ]
-    },
-    {
-      "id": 16483,
-      "name": "Sylvester Stallone",
-      "popularity": 11.5,
-      "isAlive": true,
-      "birthYear": 1946,
-      "deathDate": null,
-      "deathAge": null,
-      "profilePath": "/Aprx4oBGwdTPHqlfcYbjWlCK3aI.jpg",
-      "knownFor": [
-        "Guardians of the Galaxy Vol. 2",
-        "Men in Black",
-        "The Suicide Squad"
-      ]
-    },
-    {
-      "id": 14408,
-      "name": "Matthew Perry",
-      "popularity": 3,
-      "isAlive": false,
-      "birthYear": 1969,
-      "deathDate": "2023-10-28",
-      "deathAge": 54,
-      "profilePath": "/ecDzkLWPV1z0x31I1GTjNmLxAHk.jpg",
+      "profilePath": "/d0KthX8hVWU9BxTCG1QUO8FURRm.jpg",
       "knownFor": [
         "The Simpsons",
-        "Friends",
-        "17 Again"
+        "The Prince of Egypt",
+        "Home"
       ]
     },
     {
-      "id": 21462,
-      "name": "Raquel Welch",
-      "popularity": 2.4,
+      "id": 31070,
+      "name": "Ryan O'Neal",
+      "popularity": 2.1,
       "isAlive": false,
-      "birthYear": 1940,
-      "deathDate": "2023-02-15",
+      "birthYear": 1941,
+      "deathDate": "2023-12-08",
       "deathAge": 82,
-      "profilePath": "/UfsFJdj8vi9kHcY3HAzBS0zVKp.jpg",
+      "profilePath": "/fVOj551i42ZlmBr3BvRKvfj7Mdj.jpg",
       "knownFor": [
-        "Legally Blonde",
-        "Naked Gun 33⅓: The Final Insult",
-        "Seinfeld"
+        "Bones",
+        "Barry Lyndon",
+        "Desperate Housewives"
       ]
     },
     {
-      "id": 13604,
-      "name": "Iggy Pop",
-      "popularity": 1.9,
+      "id": 12021,
+      "name": "Mia Farrow",
+      "popularity": 3,
       "isAlive": true,
-      "birthYear": 1947,
+      "birthYear": 1945,
       "deathDate": null,
       "deathAge": null,
-      "profilePath": "/kZwFoGujhS3D39R1uyuyNbgSPr0.jpg",
+      "profilePath": "/ApgaJRoRrEzmMLlYW5VJ0tcFqPY.jpg",
       "knownFor": [
-        "The Dead Don't Die",
-        "American Dad!",
-        "Dead Man"
+        "Rosemary's Baby",
+        "Arthur and the Invisibles",
+        "Arthur and the Revenge of Maltazard"
+      ]
+    },
+    {
+      "id": 71675,
+      "name": "Nicholas Brendon",
+      "popularity": 1.4,
+      "isAlive": false,
+      "birthYear": 1971,
+      "deathDate": "2026-03-20",
+      "deathAge": 54,
+      "profilePath": "/6O5sg97Fv07EzdWjpoq3lb8KnTM.jpg",
+      "knownFor": [
+        "Criminal Minds",
+        "Coherence",
+        "Buffy the Vampire Slayer"
+      ]
+    },
+    {
+      "id": 2282,
+      "name": "Ben Kingsley",
+      "popularity": 5,
+      "isAlive": true,
+      "birthYear": 1943,
+      "deathDate": null,
+      "deathAge": null,
+      "profilePath": "/vQtBqpF2HDdzbfXHDzR4u37i1Ac.jpg",
+      "knownFor": [
+        "Shutter Island",
+        "Iron Man 3",
+        "Schindler's List"
       ]
     }
   ]
