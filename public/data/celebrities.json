@@ -1,79 +1,79 @@
 {
-  "generatedAt": "2026-12-28T05:59:28.437Z",
+  "generatedAt": "2026-12-29T06:56:26.924Z",
   "celebrities": [
     {
-      "id": 67773,
-      "name": "Steve Martin",
-      "popularity": 4.1,
+      "id": 29543,
+      "name": "Michelle Phillips",
+      "popularity": 1.8,
       "isAlive": true,
-      "birthYear": 1945,
+      "birthYear": 1944,
       "deathDate": null,
       "deathAge": null,
-      "profilePath": "/d0KthX8hVWU9BxTCG1QUO8FURRm.jpg",
+      "profilePath": "/chuI3FwECq5AmUluWCCoOm4JsAb.jpg",
+      "knownFor": [
+        "Star Trek: The Next Generation",
+        "Beverly Hills, 90210",
+        "Lois & Clark: The New Adventures of Superman"
+      ]
+    },
+    {
+      "id": 62036,
+      "name": "Robert Carradine",
+      "popularity": 1.9,
+      "isAlive": false,
+      "birthYear": 1954,
+      "deathDate": "2026-02-23",
+      "deathAge": 71,
+      "profilePath": "/kQrhmy4WKxFP8Zz8H3CUosHrhPp.jpg",
+      "knownFor": [
+        "Django Unchained",
+        "Mean Streets",
+        "Escape from L.A."
+      ]
+    },
+    {
+      "id": 172069,
+      "name": "Chadwick Boseman",
+      "popularity": 2.6,
+      "isAlive": false,
+      "birthYear": 1976,
+      "deathDate": "2020-08-28",
+      "deathAge": 43,
+      "profilePath": "/nL16SKfyP1b7Hk6LsuWiqMfbdb8.jpg",
+      "knownFor": [
+        "Avengers: Infinity War",
+        "Avengers: Endgame",
+        "Captain America: Civil War"
+      ]
+    },
+    {
+      "id": 3085,
+      "name": "James Caan",
+      "popularity": 5.1,
+      "isAlive": false,
+      "birthYear": 1940,
+      "deathDate": "2022-07-06",
+      "deathAge": 82,
+      "profilePath": "/z2Lz3rtxZ7aJjzBUkCnExvo8stn.jpg",
+      "knownFor": [
+        "The Godfather",
+        "The Godfather Part II",
+        "The Simpsons"
+      ]
+    },
+    {
+      "id": 67274,
+      "name": "Dolly Parton",
+      "popularity": 2.8,
+      "isAlive": false,
+      "birthYear": 1946,
+      "deathDate": "2026-08-25",
+      "deathAge": 80,
+      "profilePath": "/4fnvjhfjqJl2Qx8Rcl1NUd76NIn.jpg",
       "knownFor": [
         "The Simpsons",
-        "The Prince of Egypt",
-        "Home"
-      ]
-    },
-    {
-      "id": 31070,
-      "name": "Ryan O'Neal",
-      "popularity": 2.1,
-      "isAlive": false,
-      "birthYear": 1941,
-      "deathDate": "2023-12-08",
-      "deathAge": 82,
-      "profilePath": "/fVOj551i42ZlmBr3BvRKvfj7Mdj.jpg",
-      "knownFor": [
-        "Bones",
-        "Barry Lyndon",
-        "Desperate Housewives"
-      ]
-    },
-    {
-      "id": 12021,
-      "name": "Mia Farrow",
-      "popularity": 3,
-      "isAlive": true,
-      "birthYear": 1945,
-      "deathDate": null,
-      "deathAge": null,
-      "profilePath": "/ApgaJRoRrEzmMLlYW5VJ0tcFqPY.jpg",
-      "knownFor": [
-        "Rosemary's Baby",
-        "Arthur and the Invisibles",
-        "Arthur and the Revenge of Maltazard"
-      ]
-    },
-    {
-      "id": 71675,
-      "name": "Nicholas Brendon",
-      "popularity": 1.4,
-      "isAlive": false,
-      "birthYear": 1971,
-      "deathDate": "2026-03-20",
-      "deathAge": 54,
-      "profilePath": "/6O5sg97Fv07EzdWjpoq3lb8KnTM.jpg",
-      "knownFor": [
-        "Criminal Minds",
-        "Coherence",
-        "Buffy the Vampire Slayer"
-      ]
-    },
-    {
-      "id": 2282,
-      "name": "Ben Kingsley",
-      "popularity": 5,
-      "isAlive": true,
-      "birthYear": 1943,
-      "deathDate": null,
-      "deathAge": null,
-      "profilePath": "/vQtBqpF2HDdzbfXHDzR4u37i1Ac.jpg",
-      "knownFor": [
-        "Shutter Island",
-        "Iron Man 3",
-        "Schindler's List"
+        "Gnomeo & Juliet",
+        "Miss Congeniality 2: Armed and Fabulous"
       ]
     }
   ]
