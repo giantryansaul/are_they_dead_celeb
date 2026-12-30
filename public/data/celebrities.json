@@ -1,79 +1,79 @@
 {
-  "generatedAt": "2026-12-29T06:56:26.924Z",
+  "generatedAt": "2026-12-30T06:00:18.094Z",
   "celebrities": [
     {
-      "id": 29543,
-      "name": "Michelle Phillips",
-      "popularity": 1.8,
+      "id": 181465,
+      "name": "Caitlyn Jenner",
+      "popularity": 2.5,
       "isAlive": true,
-      "birthYear": 1944,
+      "birthYear": 1949,
       "deathDate": null,
       "deathAge": null,
-      "profilePath": "/chuI3FwECq5AmUluWCCoOm4JsAb.jpg",
+      "profilePath": "/uE6of7nQ9gXsEi3PrwoQUdegSFR.jpg",
       "knownFor": [
-        "Star Trek: The Next Generation",
-        "Beverly Hills, 90210",
-        "Lois & Clark: The New Adventures of Superman"
+        "Family Guy",
+        "Jack and Jill",
+        "The Kardashians"
       ]
     },
     {
-      "id": 62036,
-      "name": "Robert Carradine",
-      "popularity": 1.9,
+      "id": 34257,
+      "name": "Anthony Stewart Head",
+      "popularity": 2.2,
       "isAlive": false,
       "birthYear": 1954,
-      "deathDate": "2026-02-23",
-      "deathAge": 71,
-      "profilePath": "/kQrhmy4WKxFP8Zz8H3CUosHrhPp.jpg",
+      "deathDate": "2026-06-01",
+      "deathAge": 72,
+      "profilePath": "/eRfRWnoipu1Tx84fcuOEdfR87qb.jpg",
       "knownFor": [
-        "Django Unchained",
-        "Mean Streets",
-        "Escape from L.A."
+        "Sweeney Todd: The Demon Barber of Fleet Street",
+        "Percy Jackson: Sea of Monsters",
+        "Ghost Rider: Spirit of Vengeance"
       ]
     },
     {
-      "id": 172069,
-      "name": "Chadwick Boseman",
-      "popularity": 2.6,
+      "id": 108661,
+      "name": "Chester Bennington",
+      "popularity": 1.3,
       "isAlive": false,
       "birthYear": 1976,
-      "deathDate": "2020-08-28",
-      "deathAge": 43,
-      "profilePath": "/nL16SKfyP1b7Hk6LsuWiqMfbdb8.jpg",
+      "deathDate": "2017-07-20",
+      "deathAge": 41,
+      "profilePath": "/2PSnbJ2v1qsOlPg0A7pLECDCYXI.jpg",
       "knownFor": [
-        "Avengers: Infinity War",
-        "Avengers: Endgame",
-        "Captain America: Civil War"
+        "The Matrix Reloaded",
+        "Crank",
+        "Saw 3D"
       ]
     },
     {
-      "id": 3085,
-      "name": "James Caan",
-      "popularity": 5.1,
-      "isAlive": false,
-      "birthYear": 1940,
-      "deathDate": "2022-07-06",
-      "deathAge": 82,
-      "profilePath": "/z2Lz3rtxZ7aJjzBUkCnExvo8stn.jpg",
-      "knownFor": [
-        "The Godfather",
-        "The Godfather Part II",
-        "The Simpsons"
-      ]
-    },
-    {
-      "id": 67274,
-      "name": "Dolly Parton",
+      "id": 19144,
+      "name": "Shannen Doherty",
       "popularity": 2.8,
       "isAlive": false,
-      "birthYear": 1946,
-      "deathDate": "2026-08-25",
-      "deathAge": 80,
-      "profilePath": "/4fnvjhfjqJl2Qx8Rcl1NUd76NIn.jpg",
+      "birthYear": 1971,
+      "deathDate": "2024-07-13",
+      "deathAge": 53,
+      "profilePath": "/c3EXtxx7x4inTlf1O1GgKD5kYZa.jpg",
       "knownFor": [
-        "The Simpsons",
-        "Gnomeo & Juliet",
-        "Miss Congeniality 2: Armed and Fabulous"
+        "Riverdale",
+        "Naked Gun 33⅓: The Final Insult",
+        "Charmed"
+      ]
+    },
+    {
+      "id": 6449,
+      "name": "Warren Beatty",
+      "popularity": 1.7,
+      "isAlive": true,
+      "birthYear": 1937,
+      "deathDate": null,
+      "deathAge": null,
+      "profilePath": "/zjKCKPNw5PEInsJl7MJ9BIHlR1.jpg",
+      "knownFor": [
+        "Bonnie and Clyde",
+        "Dick Tracy",
+        "Rules Don't Apply"
       ]
     }
   ]
