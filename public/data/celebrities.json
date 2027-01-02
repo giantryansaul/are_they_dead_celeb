@@ -1,79 +1,79 @@
 {
-  "generatedAt": "2027-01-01T06:34:23.617Z",
+  "generatedAt": "2027-01-02T05:52:55.544Z",
   "celebrities": [
     {
-      "id": 4808,
-      "name": "Giancarlo Esposito",
-      "popularity": 5.2,
+      "id": 19540,
+      "name": "Peter Cullen",
+      "popularity": 3.6,
+      "isAlive": false,
+      "birthYear": 1941,
+      "deathDate": "2026-08-26",
+      "deathAge": 85,
+      "profilePath": "/bBm1pNlEG8JwJmp6f6zrVFMGiKo.jpg",
+      "knownFor": [
+        "Transformers",
+        "Predator",
+        "Transformers: Revenge of the Fallen"
+      ]
+    },
+    {
+      "id": 1,
+      "name": "George Lucas",
+      "popularity": 4.4,
+      "isAlive": true,
+      "birthYear": 1944,
+      "deathDate": null,
+      "deathAge": null,
+      "profilePath": "/mDLDvsx8PaZoEThkBdyaG1JxPdf.jpg",
+      "knownFor": [
+        "The Godfather",
+        "Star Wars",
+        "Star Wars: The Force Awakens"
+      ]
+    },
+    {
+      "id": 8944,
+      "name": "Jamie Lee Curtis",
+      "popularity": 4.6,
       "isAlive": true,
       "birthYear": 1958,
       "deathDate": null,
       "deathAge": null,
-      "profilePath": "/MJOo4QZgMAb3y8QzOUDVFQusQZ.jpg",
+      "profilePath": "/eb0lIt32WwrjtCULe5z6l9eBf06.jpg",
       "knownFor": [
-        "Breaking Bad",
-        "The Boys",
-        "The Usual Suspects"
+        "Knives Out",
+        "Everything Everywhere All at Once",
+        "Halloween"
       ]
     },
     {
-      "id": 10437,
-      "name": "Lily Tomlin",
-      "popularity": 3.1,
+      "id": 5292,
+      "name": "Denzel Washington",
+      "popularity": 7.4,
       "isAlive": true,
-      "birthYear": 1939,
+      "birthYear": 1954,
       "deathDate": null,
       "deathAge": null,
-      "profilePath": "/eoFMSqRykiaXMGCiz7Kxehfqy1W.jpg",
+      "profilePath": "/jj2Gcobpopokal0YstuCQW0ldJ4.jpg",
       "knownFor": [
-        "Spider-Man: Into the Spider-Verse",
-        "The Simpsons",
-        "The X-Files"
+        "Grey's Anatomy",
+        "The Equalizer",
+        "Training Day"
       ]
     },
     {
-      "id": 9560,
-      "name": "Ellen Burstyn",
-      "popularity": 3.2,
+      "id": 18897,
+      "name": "Jackie Chan",
+      "popularity": 13.5,
       "isAlive": true,
-      "birthYear": 1932,
+      "birthYear": 1954,
       "deathDate": null,
       "deathAge": null,
-      "profilePath": "/zGihSIVRzwmCqilnA4PmNM4C2RT.jpg",
+      "profilePath": "/nraZoTzwJQPHspAVsKfgl3RXKKa.jpg",
       "knownFor": [
-        "Interstellar",
-        "Requiem for a Dream",
-        "The Exorcist"
-      ]
-    },
-    {
-      "id": 19210,
-      "name": "James Van Der Beek",
-      "popularity": 1.5,
-      "isAlive": false,
-      "birthYear": 1977,
-      "deathDate": "2026-02-11",
-      "deathAge": 48,
-      "profilePath": "/romoF6aNi4v9UcUqRSElfeDvBuJ.jpg",
-      "knownFor": [
-        "Scary Movie",
-        "How I Met Your Mother",
-        "Law & Order: Special Victims Unit"
-      ]
-    },
-    {
-      "id": 13472,
-      "name": "Tim Curry",
-      "popularity": 4.7,
-      "isAlive": false,
-      "birthYear": 1946,
-      "deathDate": "2026-08-25",
-      "deathAge": 80,
-      "profilePath": "/8ZsGg3N3OZgxshqLOtA2kl5ckOP.jpg",
-      "knownFor": [
-        "Home Alone 2: Lost in New York",
-        "Scary Movie 2",
-        "Charlie's Angels"
+        "Kung Fu Panda",
+        "Scott Pilgrim vs. the World",
+        "Kung Fu Panda 2"
       ]
     }
   ]
